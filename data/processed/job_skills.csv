@@ -1,335 +1,589 @@
 job_id,title,company,skill
-6007904602,Analytics Manager,Wells Fargo,GenAI
-6007904322,"Assoc Dir, Software Development",IQVIA,Power BI
-6007904322,"Assoc Dir, Software Development",IQVIA,Tableau
+6019696680,Senior Lead Quantitative Analytics Specialist – AI & ML,PrimeTalentBridge,Machine Learning
+6019696668,Principal Engineer – Java GenAI,PrimeTalentBridge,GenAI
+6019553721,Data Analytics Manager (AI Engineer),Microsoft Corporation,Azure
+6019551727,Salesforce Lifecycle Services Product Owner,Emerson,Azure
+6019546068,Lead Applied AI Scientist,Best Buy,LLM
+6019330240,Snowflake admin,LTM,Python
+6019330240,Snowflake admin,LTM,SQL
+6019330240,Snowflake admin,LTM,Databricks
+6019330221,Technical Lead / Full Stack Lead,LTM,Python
+6019330221,Technical Lead / Full Stack Lead,LTM,AWS
+6019330193,Python AI Engineer,ascendion,Python
+6019330193,Python AI Engineer,ascendion,Machine Learning
+6019330193,Python AI Engineer,ascendion,Deep Learning
+6019330134,Appian Platform Support Role.,Creeno Solutions Private Limited,Kubernetes
+6019247480,AI/ML & Generative AI Architect,RADcube - A NLogix Company,Machine Learning
+6019247480,AI/ML & Generative AI Architect,RADcube - A NLogix Company,NLP
+6019247482,AI/ML & Generative AI Engineer,RADcube - A NLogix Company,Machine Learning
+6019247482,AI/ML & Generative AI Engineer,RADcube - A NLogix Company,NLP
+6019247468,Azure Data Engineer – PySpark & Microsoft Fabric,Vrinda International,Python
+6019247468,Azure Data Engineer – PySpark & Microsoft Fabric,Vrinda International,Azure
+6019247468,Azure Data Engineer – PySpark & Microsoft Fabric,Vrinda International,PySpark
+6019247353,Dataiku Developer,Next-Link,Python
+6019247353,Dataiku Developer,Next-Link,SQL
+6019247352,Analytics Engineer,Next-Link,Python
+6019247352,Analytics Engineer,Next-Link,SQL
+6019247352,Analytics Engineer,Next-Link,AWS
+6019247352,Analytics Engineer,Next-Link,Azure
+6019247352,Analytics Engineer,Next-Link,Databricks
+6019247279,Senior Data Engineer ID97634,AgileEngine,Python
+6019247279,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247279,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247283,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247283,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247283,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247281,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247281,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247281,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247285,Senior Data Engineer ID97634,AgileEngine,Python
+6019247285,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247285,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247282,Senior Data Engineer ID97634,AgileEngine,Python
+6019247282,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247282,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247286,Senior Data Engineer ID97634,AgileEngine,Python
+6019247286,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247286,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247284,Senior Data Engineer ID97634,AgileEngine,Python
+6019247284,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247284,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247289,Senior Data Engineer ID97634,AgileEngine,Python
+6019247289,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247289,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247277,Senior Data Engineer ID97634,AgileEngine,Python
+6019247277,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247277,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247291,Senior Data Engineer ID97634,AgileEngine,Python
+6019247291,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247291,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247278,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247278,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247278,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247280,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247280,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247280,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247288,Senior Data Engineer ID97634,AgileEngine,Python
+6019247288,Senior Data Engineer ID97634,AgileEngine,SQL
+6019247288,Senior Data Engineer ID97634,AgileEngine,BigQuery
+6019247273,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247273,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247273,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247271,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247271,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247271,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247275,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247275,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247275,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247274,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247274,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247274,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6019247272,Mid-level Data Engineer ID97634,AgileEngine,Python
+6019247272,Mid-level Data Engineer ID97634,AgileEngine,SQL
+6019247272,Mid-level Data Engineer ID97634,AgileEngine,BigQuery
+6018755650,GenAI Consulting for Apps & Infra,Wipro,Kubernetes
+6018755650,GenAI Consulting for Apps & Infra,Wipro,MLOps
+6018755552,Data Analyst (Power BI & Azure Databricks),Bridgestone Americas,Power BI
+6018755552,Data Analyst (Power BI & Azure Databricks),Bridgestone Americas,Azure
+6018755552,Data Analyst (Power BI & Azure Databricks),Bridgestone Americas,Databricks
+6018755587,Databricks Platform Administrator,Guidehouse,Databricks
+6018755555,Senior AI Engineer,CGI,Python
+6018755555,Senior AI Engineer,CGI,Azure
+6018755555,Senior AI Engineer,CGI,OpenAI
+6018755610,CoffeeBeans - Data Engineer,CoffeeBeans,AWS
+6018755610,CoffeeBeans - Data Engineer,CoffeeBeans,Databricks
+6018755520,"Snowflake Data Engineer (dbt, Python, SQL)",algoleap,Power BI
+6018755469,Senior Software Developer,Ford Motor Company,GCP
+6018755441,AppSierra Solutions - Senior Data Engineer,AppSierra,Python
+6018755441,AppSierra Solutions - Senior Data Engineer,AppSierra,SQL
+6018755441,AppSierra Solutions - Senior Data Engineer,AppSierra,AWS
+6018755441,AppSierra Solutions - Senior Data Engineer,AppSierra,Databricks
+6018755459,Software Engineer II - Front End,Microsoft,Azure
+6018755418,Sr. Data Analyst - Salesforce Datorama,dentsu,R
+6018755386,Senior Data Engineer,Ascentt,Machine Learning
+6018755386,Senior Data Engineer,Ascentt,GenAI
+6018755367,Sr SDET,Kumaran Systems,GenAI
+6018755334,Sr Developer,Sonata Software,AWS
+6018755332,"Team Lead, Software Development ( Java & AWS )",Infor,R
+6018706658,AWS DevOps  Jenkins  Kubernetes  GenAI,Trigent Software Private Limited,GenAI
+6018706658,AWS DevOps  Jenkins  Kubernetes  GenAI,Trigent Software Private Limited,AWS
+6018706658,AWS DevOps  Jenkins  Kubernetes  GenAI,Trigent Software Private Limited,Kubernetes
+6018706638,Python Developer@,Horigine Consulting Pvt. Ltd,Python
+6018706638,Python Developer@,Horigine Consulting Pvt. Ltd,GenAI
+6018706610,Azure Data Engineer / Microsoft Data & Analytics Developer -Remote (India candidates only),Kovan Technology Solutions,Power BI
+6018706610,Azure Data Engineer / Microsoft Data & Analytics Developer -Remote (India candidates only),Kovan Technology Solutions,Azure
+6018706610,Azure Data Engineer / Microsoft Data & Analytics Developer -Remote (India candidates only),Kovan Technology Solutions,Databricks
+6018613351,IT Systems Administrator,Ralliant,Power BI
+6018613279,Custom Software Engineer,Accenture,Python
+6018612571,Playwright Automation Lead,Zensar Technologies,JavaScript
+6018611944,Data Analyst,EXL,Machine Learning
+6018610865,"Python Developer, AVP",Deutsche Bank,Python
+6018610865,"Python Developer, AVP",Deutsche Bank,GCP
+6018610936,Senior Lead -Risk Data Scientist,GSK,Power BI
+6018610270,MLOps / LLMOps / DevOps Engineer (5 Yr),NMBR Systems,LLM
+6018610283,Technical Program Manager,Google,Machine Learning
+6018610071,Senior Software Developer,Ford Motor,GCP
+6018610026,Salesforce Lifecycle Services Product Owner,Emerson,Azure
+6018609988,"Applied Scientist II, International Machine Learning",Amazon,Machine Learning
+6018609690,Txb Banking Engineering Associate/Analyst,Goldman Sachs,Machine Learning
+6018609527,AI Product Manager (8 Yr),NMBR Systems,GenAI
+6018609407,Data Modelling,3SC,Databricks
+6018609302,Sr. Consultant,Trinity Life Sciences,LLM
+6018609302,Sr. Consultant,Trinity Life Sciences,GenAI
+6018608427,AI Engineer (3 Yr),NMBR Systems,Python
+6018608427,AI Engineer (3 Yr),NMBR Systems,GenAI
+6018607992,Manager,BSR & Co,Azure
+6018607839,"Product Manager, Payments Risk Management",Google,Machine Learning
+6018607202,Administrator - Treasury & Banking,Branch International,Machine Learning
+6018607184,Front End Developer - Manager,State Street,AWS
+6018607076,AI / ML Engineer,Accenture,Python
+6018607076,AI / ML Engineer,Accenture,Machine Learning
+6018607076,AI / ML Engineer,Accenture,Deep Learning
+6018607076,AI / ML Engineer,Accenture,NLP
+6018607076,AI / ML Engineer,Accenture,GenAI
+6018607076,AI / ML Engineer,Accenture,Azure
+6018607076,AI / ML Engineer,Accenture,OpenAI
+6018606960,Cloud Security Architect,NewVison,Azure
+6018606770,Data Architect,The Hartford,AWS
+6018606770,Data Architect,The Hartford,GCP
+6018606618,Custom Software Engineer,Accenture,Machine Learning
+6018606162,Engineering Manager - GenAI,JioStar,GenAI
+6018605890,Lead Agentic AI Engineer,Marsh McLennan,GenAI
+6018605701,Senior Analyst - Data Support,BSR & Co,Python
+6018605701,Senior Analyst - Data Support,BSR & Co,SQL
+6018605701,Senior Analyst - Data Support,BSR & Co,Power BI
+6018605701,Senior Analyst - Data Support,BSR & Co,Azure
+6018605701,Senior Analyst - Data Support,BSR & Co,PySpark
+6018605598,AI / ML Engineer,Accenture,Python
+6018605598,AI / ML Engineer,Accenture,Deep Learning
+6018605598,AI / ML Engineer,Accenture,GenAI
+6018604859,Senior AI Engineer (8 Yr),NMBR Systems,GenAI
+6018602802,"Data Center Logistics Specialist, Data Center Logistics Specialist",Amazon,AWS
+6018601818,Manager,EXL,SQL
+6018601083,Technical Lead / SME – Data Centre Design,Techwave,Excel
+6018600663,"Manager, MMF - Insights & Operational Excellence",Novartis,Python
+6018600551,Intern - Hack Simulator,Marsh McLennan,Machine Learning
+6018599621,Engineering Manager – GenAI & Conversational AI,RingCentral,Machine Learning
+6018599621,Engineering Manager – GenAI & Conversational AI,RingCentral,GenAI
+6018597820,Data Scientist 2_Digital Banking Kotak 811_0434__1077862,Kotak Mahindra Bank,R
+6018597619,Analytics Solution-Associate,JPMorganChase,Python
+6018597544,AI / ML Engineer,Accenture,Machine Learning
+6018597544,AI / ML Engineer,Accenture,Deep Learning
+6018597544,AI / ML Engineer,Accenture,GenAI
+6018596659,AI Engineer,Nutrabay,LLM
+6018596488,"Python, AWS Services, Pyspark Developer",CGI,Python
+6018596488,"Python, AWS Services, Pyspark Developer",CGI,AWS
+6018596488,"Python, AWS Services, Pyspark Developer",CGI,PySpark
+6018596323,Intern Associate Consultant,Acheron Software Consultancy,Python
+6018596323,Intern Associate Consultant,Acheron Software Consultancy,JavaScript
+6018596151,DE&A - Core - Cloud Data Engineering - Databricks,Zensar Technologies,Azure
+6018596151,DE&A - Core - Cloud Data Engineering - Databricks,Zensar Technologies,Databricks
+6018595629,Data Analytics AI ML,EXL,Python
+6018595629,Data Analytics AI ML,EXL,SQL
+6018595629,Data Analytics AI ML,EXL,Excel
+6018595629,Data Analytics AI ML,EXL,AWS
+6018595629,Data Analytics AI ML,EXL,Azure
+6018595629,Data Analytics AI ML,EXL,GCP
+6018594618,Senior Full Stack Engineer - Assistant Vice President,State Street,AWS
+6018594563,Data Analyst - Operations,the Company,R
+6018594082,Software Engineer II - Front End,Microsoft,Azure
+6018593493,Manager-Audit Automation,DAMAC Group,LLM
+6018593251,Senior Power BI Developer,Ford Motor,Power BI
+6018593251,Senior Power BI Developer,Ford Motor,BigQuery
+6018592889,Reporting Application Developer,Black Box,Power BI
+6018592219,DevOps Manager,Weekday,AWS
+6018592206,Data Engineer,Accenture,Python
+6018592206,Data Engineer,Accenture,SQL
+6018592206,Data Engineer,Accenture,BigQuery
+6018592120,Manager,EXL,SQL
+6018591945,"Data Analytics & Platform Strategy Lead, VP",Deutsche Bank,GCP
+6018591945,"Data Analytics & Platform Strategy Lead, VP",Deutsche Bank,BigQuery
+6018591750,Data Engineer,Accenture,Python
+6018591750,Data Engineer,Accenture,SQL
+6018591750,Data Engineer,Accenture,BigQuery
+6018591475,Digital Finance CoE - Technical/Python - Senior,BSR & Co,Python
+6018591475,Digital Finance CoE - Technical/Python - Senior,BSR & Co,SQL
+6018591475,Digital Finance CoE - Technical/Python - Senior,BSR & Co,Pandas
+6018591475,Digital Finance CoE - Technical/Python - Senior,BSR & Co,NumPy
+6018591475,Digital Finance CoE - Technical/Python - Senior,BSR & Co,Scikit-learn
+6018591388,Senior AI / ML Engineer,Fortive,Machine Learning
+6018591388,Senior AI / ML Engineer,Fortive,Deep Learning
+6018591388,Senior AI / ML Engineer,Fortive,LLM
+6018591388,Senior AI / ML Engineer,Fortive,MLOps
+6018591165,Software Engineer- Computer Vision,Stryker,Deep Learning
+6018590750,Engagement Manager,Quantiphi,Excel
+6018590470,"Software Development Manager III, WWRR RWA Team",Amazon,R
+6018589319,AI / ML Engineer,Accenture,Python
+6018589319,AI / ML Engineer,Accenture,Machine Learning
+6018589319,AI / ML Engineer,Accenture,Deep Learning
+6018589319,AI / ML Engineer,Accenture,GenAI
+6018588826,"Manager, Sales Technology & Analytics Enablement (P)",Alcon Research,Tableau
+6018588610,Capital Market Corporate Know Your Customer Team Member-BPS,Hexaware,Python
+6018588610,Capital Market Corporate Know Your Customer Team Member-BPS,Hexaware,SQL
+6018587450,Lead – MLOps & LLMOps,Sigmoid,AWS
+6018587450,Lead – MLOps & LLMOps,Sigmoid,Databricks
+6018587450,Lead – MLOps & LLMOps,Sigmoid,OpenAI
+6018587450,Lead – MLOps & LLMOps,Sigmoid,MLOps
+6018587043,Custom Software Engineer,Accenture,Python
+6018586843,AI Engineer Lead Analyst,CGI,AWS
+6018586057,AI / ML Engineer,Accenture,Machine Learning
+6018586057,AI / ML Engineer,Accenture,Deep Learning
+6018586057,AI / ML Engineer,Accenture,GenAI
+6018583340,QA Automation - Manager,State Street,AWS
+6018581535,Full Stack Developer - Manager,State Street,AWS
+6018579850,Data Analyst- Power BI Developer,CAI,Power BI
+6018554353,Senior Data Engineer,GSSTech Group,SQL
+6018554353,Senior Data Engineer,GSSTech Group,PySpark
+6018554355,Product Manager,Weekday AI,GenAI
+6018554358,AI Engineer,Weekday AI,LLM
+6018554358,AI Engineer,Weekday AI,OpenAI
+6018435378,Senior Data Analyst (Hyderabad),Sia,Power BI
+6018406827,Associate Treasury,Branch International,Machine Learning
+6018406380,Lead Data Scientist,Weekday AI,Machine Learning
+6018406380,Lead Data Scientist,Weekday AI,Deep Learning
+6018406380,Lead Data Scientist,Weekday AI,NLP
+6018358678,Sr. AI Engineer,Statsby Solutions Pvt Ltd,Machine Learning
+6018314680,Director of Platform Engineering,MeeruAI,Machine Learning
+6018314680,Director of Platform Engineering,MeeruAI,AWS
+6018314680,Director of Platform Engineering,MeeruAI,Azure
+6018314680,Director of Platform Engineering,MeeruAI,GCP
+6018314373,Production Support,Kumaran Systems,GenAI
+6018314518,Machine Learning Engineer,Weekday AI,Machine Learning
+6018314270,Lead Data Scientist,Weekday AI,Machine Learning
+6018314270,Lead Data Scientist,Weekday AI,Deep Learning
+6018314270,Lead Data Scientist,Weekday AI,NLP
+6018314297,Senior AI Engineer/Tech Lead,Weekday AI,LLM
+6018314294,Sr Databricks Engineer,Unison Group,Azure
+6018314294,Sr Databricks Engineer,Unison Group,Databricks
+6018314286,Sr Databricks Engineer,Unison Group,Azure
+6018314286,Sr Databricks Engineer,Unison Group,Databricks
+6018314271,Lead Data Scientist,Weekday AI,Machine Learning
+6018314271,Lead Data Scientist,Weekday AI,Deep Learning
+6018314271,Lead Data Scientist,Weekday AI,NLP
+6018314188,Senior Software Engineer(MLOps),Cyient,Python
+6018314188,Senior Software Engineer(MLOps),Cyient,SQL
+6018314188,Senior Software Engineer(MLOps),Cyient,AWS
+6018314188,Senior Software Engineer(MLOps),Cyient,Databricks
+6018314182,Associate Finance (Taxation),Branch International,Machine Learning
+6018314089,"AWS Cloud Engineer – Development, Automation & AI",Barclays,Python
+6018314089,"AWS Cloud Engineer – Development, Automation & AI",Barclays,AWS
+6018314167,Senior Consultant (Databricks),Unison Group,Databricks
+6018314050,Senior ML Engineer,Anko GCC,MLOps
+6018314073,"Python, AWS Services, Pyspark Developer",CGI,Python
+6018314073,"Python, AWS Services, Pyspark Developer",CGI,AWS
+6018314073,"Python, AWS Services, Pyspark Developer",CGI,PySpark
+6018300128,Yamaha Motor - Senior Generative AI Engineer - Python/LLM,Yamaha Motor Solutions India,LLM
+6018300128,Yamaha Motor - Senior Generative AI Engineer - Python/LLM,Yamaha Motor Solutions India,GenAI
+6018300056,Senior Power BI Developer,Ford Motor Company,Power BI
+6018300056,Senior Power BI Developer,Ford Motor Company,BigQuery
+6018300007,Data Engineer -Databricks - Tieto Tech Consulting (m/f/d),Tieto,SQL
+6018300007,Data Engineer -Databricks - Tieto Tech Consulting (m/f/d),Tieto,Azure
+6018300007,Data Engineer -Databricks - Tieto Tech Consulting (m/f/d),Tieto,Databricks
+6018300007,Data Engineer -Databricks - Tieto Tech Consulting (m/f/d),Tieto,PySpark
+6018299890,Databricks TPM,R Systems,Databricks
+6018299890,Databricks TPM,R Systems,R
+6017999315,"Assistant Director, Artificial Intelligence/Machine Learning",HSBC,Machine Learning
+6017999274,"Senior Technical Lead, Data Architecture & Design",Stryker,Azure
+6017999274,"Senior Technical Lead, Data Architecture & Design",Stryker,Databricks
+6017998296,ABAP Application Engineering Specialist - RICODE Platform,SAP,SQL
+6017994820,Sr. Data Engineer,Mondelez International,R
+6017993504,Senior AI / ML Engineer,Fortive Corporation,Machine Learning
+6017993504,Senior AI / ML Engineer,Fortive Corporation,Deep Learning
+6017993504,Senior AI / ML Engineer,Fortive Corporation,LLM
+6017993504,Senior AI / ML Engineer,Fortive Corporation,MLOps
+6017993509,Sr Data Scientist,GE Aerospace,Machine Learning
+6017993312,Sr. Developer,Cognizant,Databricks
+6017993312,Sr. Developer,Cognizant,PySpark
+6017993323,AI-Aware Data Engineer,Cognizant,SQL
+6017993318,Sr. Developer,Cognizant,Azure
+6017993318,Sr. Developer,Cognizant,LangChain
+6017993319,Sr Developer,Cognizant,GenAI
+6017993284,Pyspark Databricks Data Engineer,Citigroup,PySpark
+6017993266,Senior Python Developer - Assistant Vice President,Citigroup,Python
+6017992919,"Applied Scientist II, International Machine Learning",Amazon,Machine Learning
+6017990243,Intermediate Quality engineer,CIBC India,Azure
+6017978524,Machine Learning Engineer,Whitefield Careers,Python
+6017978524,Machine Learning Engineer,Whitefield Careers,Machine Learning
+6017978527,PL/SQL Developer,Whitefield Careers,SQL
+6017978291,GCP Architect,People First Consultants,GCP
+6017978287,Data Analytics Lead,People First Consultants,Machine Learning
+6017978287,Data Analytics Lead,People First Consultants,GenAI
+6017792138,Engineering Manager - Servicenow & AI Automation (Immediate Joiner),ascendion,GenAI
+6017792134,Senior GenAI Engineer,ascendion,GenAI
+6017792134,Senior GenAI Engineer,ascendion,LangChain
+6017463622,Web Developer,Mouser Electronics,SQL
+6017463622,Web Developer,Mouser Electronics,JavaScript
+6017409868,Data & AI Engineer / Data Scientist,Acesoft Labs India Pvt,Machine Learning
+6017408842,Python  AI,Trigent Software Private Limited,Python
+6017408842,Python  AI,Trigent Software Private Limited,LangChain
+6017339370,Senior Data Engineer Analyst,PubMatic,SQL
+6017339370,Senior Data Engineer Analyst,PubMatic,Excel
+6017337358,"Senior Technical Lead, Data Architecture & Design",Stryker,Azure
+6017337358,"Senior Technical Lead, Data Architecture & Design",Stryker,Databricks
+6017334117,"Spclst , Software Engineering",MSD,LangChain
+6017333703,Packaged/SaaS Application Engineer,Accenture,Azure
+6017333703,Packaged/SaaS Application Engineer,Accenture,Databricks
+6017332843,Sr Data Scientist,GE Aerospace,Machine Learning
+6017312893,Data Scientist - Machine Learning & Customer Analytics,Thomson Reuters,Machine Learning
+6017312147,Senior Lead Software Engineer - Salesforce,JPMorganChase,LLM
+6017170376,Senior Business Analyst,Haparz Pvt Ltd,SQL
+6017137915,Sr Developer,Cognizant,GenAI
+6017137843,Senior Business Analyst,Version 1,AWS
+6017137831,Senior Analyst: 1124,C5i,Machine Learning
+6017137831,Senior Analyst: 1124,C5i,Deep Learning
+6017137831,Senior Analyst: 1124,C5i,NLP
+6017137742,Senior Machine Learning Engineer - Responsible AI,Atlassian,Machine Learning
+6016958782,Sr Databricks Engineer,Unison Group,Azure
+6016958782,Sr Databricks Engineer,Unison Group,Databricks
+6016553019,SEO & AEO Manager,Neuraleap Technologies Group,R
+6016377448,HR Executive,IncubXperts TechnoConsulting Pvt Ltd,Machine Learning
+6016170806,Senior Data Scientist_MC,Trigent Software Private Limited,Machine Learning
+6016170806,Senior Data Scientist_MC,Trigent Software Private Limited,NLP
+6016170806,Senior Data Scientist_MC,Trigent Software Private Limited,LLM
+6016170806,Senior Data Scientist_MC,Trigent Software Private Limited,PyTorch
+6016170835,Business Analyst,Trigent Software Private Limited,SQL
+6016170840,Python Gen AI,Trigent Software Private Limited,Python
+6016170840,Python Gen AI,Trigent Software Private Limited,GenAI
+6016170840,Python Gen AI,Trigent Software Private Limited,AWS
+6016170840,Python Gen AI,Trigent Software Private Limited,Azure
+6016170840,Python Gen AI,Trigent Software Private Limited,LangChain
+6016170840,Python Gen AI,Trigent Software Private Limited,OpenAI
+6016170840,Python Gen AI,Trigent Software Private Limited,Kubernetes
+6016083408,Custom Software Engineer,Accenture,Python
+6016083408,Custom Software Engineer,Accenture,GCP
+6015927513,Principal Software Engineer - Data,Esyasoft Technologies Private Limited,Power BI
+6015927503,Principal Software Engineer - Data,Esyasoft Technologies Private Limited,Databricks
+6015849917,US HR & Employment Compliance Specialist – US Workforce,BlitzenX,R
+6015849784,MLOps Engineer,EAZYGURUS IT TRAINING,Machine Learning
+6015849784,MLOps Engineer,EAZYGURUS IT TRAINING,MLOps
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,Python
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,Machine Learning
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,LLM
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,Azure
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,Databricks
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,LangChain
+6015849657,ML Ops Engineer (Core ML  MLOps),Fractal,MLOps
+6015849694,Program Manager,eClerx,Machine Learning
+6015849824,Data analyst,R-Insights Research Company,R
+6015271826,Azure Databricks,Arrow Point Management Services,Python
+6015271826,Azure Databricks,Arrow Point Management Services,SQL
+6015271826,Azure Databricks,Arrow Point Management Services,Azure
+6015271826,Azure Databricks,Arrow Point Management Services,Databricks
+6012641395,Principal Financial Analyst,NTT,R
+6012631710,Senior Resource Manager,Jellyfish,Excel
+6012616414,Data Engineer,Accenture,Azure
+6012616414,Data Engineer,Accenture,Databricks
+6012337379,Senior MLOps Engineer - DSX Enablement,NVIDIA,MLOps
+6012047090,Artificial Intelligence & Machine Learning Engineer,SanDisk,Machine Learning
+6012045528,Software Engr II,Honeywell Technologies,Azure
+6012044621,AWS Agentic AI Architect,Cognizant,Python
+6012044621,AWS Agentic AI Architect,Cognizant,GenAI
+6012044621,AWS Agentic AI Architect,Cognizant,AWS
+6012044621,AWS Agentic AI Architect,Cognizant,LangChain
+6012044621,AWS Agentic AI Architect,Cognizant,Kubernetes
+6012044621,AWS Agentic AI Architect,Cognizant,Docker
+6011853940,Generative AI Architect/AI Architect,rapsys tech solutions,Python
+6011853940,Generative AI Architect/AI Architect,rapsys tech solutions,GenAI
+6011853963,Data Scientist/Machine Learning,Infosys Limited,Python
+6011853963,Data Scientist/Machine Learning,Infosys Limited,Machine Learning
+6011426158,"Specialist, Data Science - AI Engineer Agentic Products - FDE",MSD,LLM
+6011425452,"Specialist, Data Science - AI Engineer Agentic Products - FDE",MSD,LLM
+6011425340,Senior Data Scientist,Fractal,Machine Learning
+6011425290,"Specialist, Data Science - AI Engineer Agentic Products - FDE",MSD,LLM
+6011425178,AI / ML Engineer,Accenture,Machine Learning
+6011425178,AI / ML Engineer,Accenture,Deep Learning
+6011425178,AI / ML Engineer,Accenture,GenAI
+6011422444,Support Engineers,Quantiphi,Excel
+6011420368,Software Engr II,Honeywell,Azure
+6011418760,Team Member - MIS & Analytics,Tata Teleservices,Power BI
+6011416333,"Specialist, Data Science - AI Engineer Agentic Products - FDE",MSD,LLM
+6011415711,Custom Software Engineer,Accenture,Python
+6011414778,Lead LLMOps Engineer,Fractal,LLM
+6011408600,"Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE",MSD,LLM
+6011406078,GenAI Tech Lead-BPS,Hexaware,Python
+6011406078,GenAI Tech Lead-BPS,Hexaware,SQL
+6011405927,Lead Data Architect | Databricks Lakehouse & Quick Commerce,Fractal,Databricks
+6011404995,"Associate Specialist, AI Engineer Agentic Products-FDE",MSD,LLM
+6011404760,"Associate Specialist, - AI Engineer Agentic Products-FDE",MSD,LLM
+6011403201,Support Engineers - CBE,Quantiphi,Excel
+6011402225,"Specialist, Data Science - AI Engineer Agentic Products - FDE",MSD,LLM
+6011189401,Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athens,Goldman Sachs,Machine Learning
+6011157724,Senior Al Engineer,Cornerstone OnDemand,Machine Learning
+6011156134,Data Migration,SEGULA Technologies,Python
+6010765105,"Senior Machine Learning Engineering Specialist, SAP Concur",SAP,MLOps
+6010765108,Machine Learning Engineering Specialist,SAP,Python
+6010765108,Machine Learning Engineering Specialist,SAP,AWS
+6010765108,Machine Learning Engineering Specialist,SAP,Kubernetes
+6010765108,Machine Learning Engineering Specialist,SAP,Docker
+6010764175,Principal AI/ML Architect,GE Vernova,Machine Learning
+6010616844,"Principal Machine Learning Engineer, ITC",Nike Inc.,Machine Learning
+6010586483,ML Systems Engineer,Umanist Staffing LLC,Machine Learning
+6010586359,Agentic AI / GenAI Engineer (Data Scientist)_sh,Iassess Consultants,LLM
+6010586359,Agentic AI / GenAI Engineer (Data Scientist)_sh,Iassess Consultants,GenAI
+6010586420,Data Scientist_sh,Iassess Consultants,LLM
+6010586420,Data Scientist_sh,Iassess Consultants,GenAI
+6010123971,MLOps Engineer,NielsenIQ,Machine Learning
+6010058561,Data Scientist,Acesoft Labs India Pvt,GenAI
+6009977486,DE&A - AIML - Machine Learning - Python,Zensar Technologies,Python
+6009977486,DE&A - AIML - Machine Learning - Python,Zensar Technologies,LLM
+6009977486,DE&A - AIML - Machine Learning - Python,Zensar Technologies,Azure
+6009977486,DE&A - AIML - Machine Learning - Python,Zensar Technologies,OpenAI
+6009976920,Senior Data & AI Engineer,Orion Innovation Naukri,LLM
+6009976690,AI Architect,Accenture,LLM
+6009976690,AI Architect,Accenture,Databricks
+6009976641,"Senior Backend, Data & ML Developer",Jobgether,Machine Learning
+6009968650,Packaged/SaaS App Engineering Lead,Accenture,AWS
+6009968650,Packaged/SaaS App Engineering Lead,Accenture,Kubernetes
+6009967643,AI/ML Specialist,Equifax,Machine Learning
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,Python
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,LLM
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,Pandas
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,NumPy
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,Scikit-learn
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,TensorFlow
+6009962450,Manager - AI/ Gen AI/ Agentic AI Lead (B2B),Accenture,PyTorch
+6009961663,Associate Architect - Machine Learning Engineer,Quantiphi,Excel
+6009961663,Associate Architect - Machine Learning Engineer,Quantiphi,R
+6009956436,"Machine Learning Engineer II, Field AI Inference",Amazon,Machine Learning
+6009950833,Machine Learning Engineer,Experity India,Machine Learning
+6009949222,DE&A - AIML - Machine Learning - Python,Zensar Technologies,Python
+6009949222,DE&A - AIML - Machine Learning - Python,Zensar Technologies,Azure
+6009943144,Test Engineer,Quality Engineering,Python
+6009943144,Test Engineer,Quality Engineering,SQL
+6009943103,"Senior/Distinguished Member of Technical Staff, AI/ML Semiconductor Device Engineering",Micron,Machine Learning
+6009652817,LMTS - Lead AI/ML Engineer (LLM Post-Training),SalesForce-ad,LLM
+6009335873,"Senior Life Sciences Analyst, AI Model Training",Norstella,R
+6009333870,"Machine Learning Engineer II, Enki",Amazon,Machine Learning
+6009333863,"Machine Learning Engineer II, Field AI Inference",Amazon,Machine Learning
+6009138335,Senior Technologist - AI/GenAI/Python-Q3 FY 27,Infosys Limited,Python
+6009138335,Senior Technologist - AI/GenAI/Python-Q3 FY 27,Infosys Limited,LLM
+6009138059,Senior Technologist - AI/GenAI-Q3 FY 26,Infosys Limited,Python
+6009138059,Senior Technologist - AI/GenAI-Q3 FY 26,Infosys Limited,LLM
+6009138075,Technology analyst,Infosys Limited,LLM
+6009138107,DNA Industry Pirncipal GCC,Infosys Limited,Machine Learning
+6009138107,DNA Industry Pirncipal GCC,Infosys Limited,GenAI
+6009134297,Gen AI Architect (40),Mitr HR Private Limited,GenAI
+6009134338,Enterprises Sales Manager-IT Services,Durapid Technologies Pvt Ltd,Databricks
+6009134091,GenAI Platform & DevSecOps Architect,Deservely Technologies Pvt Ltd,GenAI
+6009130002,AI ML DevOps Engineer,Siemens Healthineers,Machine Learning
+6009130002,AI ML DevOps Engineer,Siemens Healthineers,Azure
+6008760175,Machine Learning Engineering Specialist,SAP IT Business Systeme,Python
+6008760175,Machine Learning Engineering Specialist,SAP IT Business Systeme,AWS
+6008760175,Machine Learning Engineering Specialist,SAP IT Business Systeme,Kubernetes
+6008760175,Machine Learning Engineering Specialist,SAP IT Business Systeme,Docker
+6008760150,"Senior Machine Learning Engineering Specialist, SAP Concur",SAP IT Business Systeme,MLOps
+6008718978,AI Engineer (FDE),AuxoAI,LLM
+6008613063,Senior AI Engineer (LLM Inference & Fine-Tuning),Jobgether,Machine Learning
+6008613063,Senior AI Engineer (LLM Inference & Fine-Tuning),Jobgether,LLM
+6008608097,GenAI Engineer,Fractal,Python
+6008608097,GenAI Engineer,Fractal,LLM
+6008608097,GenAI Engineer,Fractal,Pandas
+6008608097,GenAI Engineer,Fractal,NumPy
+6008608097,GenAI Engineer,Fractal,Scikit-learn
+6008606222,Data Architect,Zensar Technologies,SQL
+6008606222,Data Architect,Zensar Technologies,GenAI
+6008606222,Data Architect,Zensar Technologies,Azure
+6008606222,Data Architect,Zensar Technologies,Databricks
+6008606222,Data Architect,Zensar Technologies,R
+6008605235,Sr. Data Engineer,Zensar Technologies,GenAI
+6008605235,Sr. Data Engineer,Zensar Technologies,Azure
+6008604639,Machine Learning Engineer,Jobgether,Machine Learning
+6008604639,Machine Learning Engineer,Jobgether,Deep Learning
+6008604639,Machine Learning Engineer,Jobgether,LLM
+6008603804,Gen AI Engineer - AD,BSR & Co,GenAI
+6008603401,The Core Engineering - Associate-Software Engineering,Goldman Sachs,Machine Learning
+6008601530,Associate - GenAI Engineer,Jobgether,GenAI
+6008599632,ML Engineer,Zensar Technologies,Machine Learning
+6008599632,ML Engineer,Zensar Technologies,MLOps
+6008598521,Senior Software Engineer – AgentOps,Pearson,GenAI
+6008590097,DevOps/MLOps Engineer,Jobgether,Machine Learning
+6008590097,DevOps/MLOps Engineer,Jobgether,MLOps
+6008588882,Large Language Model Architect,Accenture,LLM
+6008588228,"Machine Learning Engineer II, Enki",Amazon,Machine Learning
+6008586708,GenAI Tech Lead-BPS,Hexaware,Deep Learning
+6008586708,GenAI Tech Lead-BPS,Hexaware,LLM
+6008586708,GenAI Tech Lead-BPS,Hexaware,AWS
+6008586708,GenAI Tech Lead-BPS,Hexaware,Azure
+6008586708,GenAI Tech Lead-BPS,Hexaware,TensorFlow
+6008586708,GenAI Tech Lead-BPS,Hexaware,PyTorch
+6008585120,Senior Artificial Intelligence/Machine Learning Engineer,Ciklum,Machine Learning
+6008325165,Sr AI Engineer,Bean HR Consulting,Machine Learning
+6008325165,Sr AI Engineer,Bean HR Consulting,Deep Learning
+6008325171,Data Engineer,Bean HR Consulting,Python
+6008325171,Data Engineer,Bean HR Consulting,MLOps
+6008324141,AI/ML Engineer â Generative AI & LLM,Nasugroupcom,Python
+6008324141,AI/ML Engineer â Generative AI & LLM,Nasugroupcom,LLM
+6008255552,Agentic AI - Lead Engineer,Ford Motor Company,LangChain
+6008253694,DE-Cloud Native and Application Data Architect-GCP-GDSN02,EY,GCP
+6008253444,MLOps & Cloud Infrastructure Engineer,Virallens,MLOps
+6008253060,Sr. DevOps Engineer,algoleap,AWS
+6008253060,Sr. DevOps Engineer,algoleap,Azure
+6008253060,Sr. DevOps Engineer,algoleap,Docker
+6008248413,"Machine Learning Engineer II, Field AI Inference",ADCI - Karnataka,Machine Learning
 6007904304,Senior Software Engineer - AgentOps,Pearson,GenAI
-6007903957,Senior Salesforce Developer (AI-Aware),MiniMed,R
-6007903954,Software Engineer,Microsoft Corporation,Azure
-6007903879,Data Engineer- SME,Kyndryl,SQL
-6007903879,Data Engineer- SME,Kyndryl,Databricks
-6007903879,Data Engineer- SME,Kyndryl,PySpark
-6007903895,Managed IaaS Engineer,Kyndryl,Azure
-6007903901,Data Engineer - Consumer,Labcorp,Databricks
-6007903904,Data Engineer - Consumer,Labcorp,Databricks
-6007903675,Apprentice - Associate Software Engineer,Red Hat,R
-6007903326,R&D Engr/Scientist II,Honeywell Technologies,R
-6007903175,"People Analyst, Scaled Analytics",Google,Statistics
-6007871842,Data Science,Rysun Labs Pvt Ltd,Python
-6007871842,Data Science,Rysun Labs Pvt Ltd,SQL
-6007871842,Data Science,Rysun Labs Pvt Ltd,Machine Learning
-6007871842,Data Science,Rysun Labs Pvt Ltd,Deep Learning
-6007871842,Data Science,Rysun Labs Pvt Ltd,Pandas
-6007871842,Data Science,Rysun Labs Pvt Ltd,NumPy
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,Python
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,Machine Learning
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,Azure
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,GCP
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,Databricks
 6007657744,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys Limited,MLOps
-6007657651,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,Python
-6007657651,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,AWS
-6007657651,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,PySpark
-6007657716,AWS Data Engineer,Infosys Limited,Python
-6007657716,AWS Data Engineer,Infosys Limited,AWS
-6007657642,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,Python
-6007657642,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,AWS
-6007657642,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,PySpark
-6007657671,Lead Engineer - II_SAS Business Intelligence & Analytics,Citiustech Healthcare Technology Private Limited,Python
-6007657671,Lead Engineer - II_SAS Business Intelligence & Analytics,Citiustech Healthcare Technology Private Limited,PySpark
-6007657690,Data Scientist: Artificial Intelligence,IBM,Machine Learning
-6007657690,Data Scientist: Artificial Intelligence,IBM,Deep Learning
-6007657678,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,Python
-6007657678,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,AWS
-6007657678,AWS Python Full Stack,Citiustech Healthcare Technology Private Limited,PySpark
 6007657703,"AI/ML, Python, SQL, Azure ML, MLFlow Support",Infosys Limited,Python
 6007657703,"AI/ML, Python, SQL, Azure ML, MLFlow Support",Infosys Limited,SQL
 6007657703,"AI/ML, Python, SQL, Azure ML, MLFlow Support",Infosys Limited,Machine Learning
 6007657703,"AI/ML, Python, SQL, Azure ML, MLFlow Support",Infosys Limited,Azure
-6007657628,Python Data Engineer,Citiustech Healthcare Technology Private Limited,Python
-6007657628,Python Data Engineer,Citiustech Healthcare Technology Private Limited,AWS
-6007657628,Python Data Engineer,Citiustech Healthcare Technology Private Limited,PySpark
-6007657633,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,Python
-6007657633,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,AWS
-6007657633,Software Engineer_Data Engineering,Citiustech Healthcare Technology Private Limited,PySpark
-6007652864,Sr Manager Client Technology,Altera Digital Health  LLP,Kubernetes
-6007652863,Principle Systems Engineer,Altera Digital Health  LLP,Azure
-6007651731,Senior Data Scientist,Zorba Consulting India,Python
-6007651731,Senior Data Scientist,Zorba Consulting India,SQL
-6007651731,Senior Data Scientist,Zorba Consulting India,Machine Learning
-6007651731,Senior Data Scientist,Zorba Consulting India,Pandas
-6007651731,Senior Data Scientist,Zorba Consulting India,NumPy
-6007651531,Senior Databricks Data Engineer,Zorba Consulting India,Python
-6007651531,Senior Databricks Data Engineer,Zorba Consulting India,SQL
-6007651531,Senior Databricks Data Engineer,Zorba Consulting India,AWS
-6007651531,Senior Databricks Data Engineer,Zorba Consulting India,Databricks
-6007651575,MDM Profisee Expert / Profisee MDM Consultant,Zorba Consulting India,Azure
-6007651464,"Senior Backend, Data & ML Developer",HyrEzy Talent Solutions,Python
-6007649720,AI & Automation Validation Engineer,Siemens Healthineers,LLM
-6007649644,DevOps Engineer – Agentic Engineering,Siemens Healthineers,Azure
-6007154928,Snowflake Technical Architect,R Systems,R
-6007154860,"AI / ML Engineer (Large Language Models, 13 yrs)",Archer,Deep Learning
-6007154860,"AI / ML Engineer (Large Language Models, 13 yrs)",Archer,GenAI
-6007154829,AI/Software Engineer,Applied Systems,LLM
-6007154829,AI/Software Engineer,Applied Systems,GenAI
-6007154823,Manager -Data Engineering,Chalhoub Group,Excel
-6007154813,Senior Node Fullstack Developer,Sonata Software,AWS
-6007154813,Senior Node Fullstack Developer,Sonata Software,JavaScript
-6007129494,OutSystems Technical Lead,Version 1,AWS
-6007129638,AI Engineer,Avaloq,Python
-6007129638,AI Engineer,Avaloq,JavaScript
-6007129495,"Manager, Engineering",NielsenIQ,Python
-6007129495,"Manager, Engineering",NielsenIQ,Azure
-6007129495,"Manager, Engineering",NielsenIQ,NumPy
-6007129434,AI Application Engineer,Brainwonders,LLM
-6007129434,AI Application Engineer,Brainwonders,AWS
-6007129434,AI Application Engineer,Brainwonders,OpenAI
-6007091057,Data Engineer,Cyberidentitysolutions,SQL
-6007091057,Data Engineer,Cyberidentitysolutions,AWS
-6007091057,Data Engineer,Cyberidentitysolutions,Azure
-6007090990,Engineering Associate,Trigent Software Private Limited,Excel
-6007090944,Tech Business Analyst,Acme Services Private Limited,SQL
-6007090944,Tech Business Analyst,Acme Services Private Limited,AWS
-6007089813,Data Analyst,Weekday AI,Python
-6007089813,Data Analyst,Weekday AI,SQL
-6007089813,Data Analyst,Weekday AI,Tableau
-6007089825,Machine Learning Engineer,Weekday AI,Python
-6007089825,Machine Learning Engineer,Weekday AI,SQL
-6007089825,Machine Learning Engineer,Weekday AI,Machine Learning
-6007089825,Machine Learning Engineer,Weekday AI,Scikit-learn
+6007657716,AWS Data Engineer,Infosys Limited,Python
+6007657716,AWS Data Engineer,Infosys Limited,AWS
 6006973892,"D&IT Staff Architect, Data & Analytics",Corning,Databricks
-6006955999,AI / ML Engineer,Accenture,Deep Learning
-6006955999,AI / ML Engineer,Accenture,GenAI
 6006955763,AI / ML Engineer,Accenture,Python
 6006955763,AI / ML Engineer,Accenture,Deep Learning
 6006955763,AI / ML Engineer,Accenture,GenAI
-6006955719,Data Engineer,Accenture,Databricks
-6006955042,AI / ML Engineer,Accenture,Deep Learning
-6006955042,AI / ML Engineer,Accenture,GenAI
-6006954910,Cloud Developer,TVH,Python
-6006954910,Cloud Developer,TVH,NLP
-6006954453,Cloud DevOps - Build & Engineering,Zensar Technologies,GenAI
-6006954453,Cloud DevOps - Build & Engineering,Zensar Technologies,AWS
-6006954453,Cloud DevOps - Build & Engineering,Zensar Technologies,Azure
-6006954412,AI / ML Engineer,Accenture,Deep Learning
-6006954412,AI / ML Engineer,Accenture,GenAI
 6006953934,DevOps/MLOps Engineer,CAI,MLOps
-6006953930,"Data Engineer I, Business Data Technologies",Amazon,AWS
-6006953667,Lead Software Engineer- Java/Python  Agentic AI skill,Gartner,Machine Learning
-6006953484,"People Analyst, Scaled Analytics",Google,Power BI
-6006953484,"People Analyst, Scaled Analytics",Google,Tableau
-6006953484,"People Analyst, Scaled Analytics",Google,Statistics
 6006953151,LLM Full Stack Engineer,Accenture,Machine Learning
 6006953151,LLM Full Stack Engineer,Accenture,LLM
-6006952865,"Manager/Senior Manager, Forward Deployed Engineering",Databricks,Databricks
-6006952778,AI / ML Engineer,Accenture,Machine Learning
-6006952778,AI / ML Engineer,Accenture,Deep Learning
-6006952778,AI / ML Engineer,Accenture,GenAI
-6006952686,Databricks - Associate Architect II - GR - 40516-75570 -JR206254,Carelon Global Solutions,AWS
-6006952686,Databricks - Associate Architect II - GR - 40516-75570 -JR206254,Carelon Global Solutions,GCP
-6006952686,Databricks - Associate Architect II - GR - 40516-75570 -JR206254,Carelon Global Solutions,Databricks
-6006952373,Senior AI Engineer,RhythmX AI,Machine Learning
-6006952373,Senior AI Engineer,RhythmX AI,GenAI
-6006952145,Full Stack AI Engineer- .NET,Law In Order,Python
-6006952145,Full Stack AI Engineer- .NET,Law In Order,SQL
-6006952145,Full Stack AI Engineer- .NET,Law In Order,LLM
-6006952145,Full Stack AI Engineer- .NET,Law In Order,AWS
-6006952145,Full Stack AI Engineer- .NET,Law In Order,Azure
-6006952145,Full Stack AI Engineer- .NET,Law In Order,LangChain
-6006952145,Full Stack AI Engineer- .NET,Law In Order,OpenAI
-6006952145,Full Stack AI Engineer- .NET,Law In Order,Docker
-6006951229,AI / ML Engineer,Accenture,Deep Learning
-6006951229,AI / ML Engineer,Accenture,GenAI
-6006951087,Data Engineer (AWSPyspark),Zensar Technologies,Python
-6006951087,Data Engineer (AWSPyspark),Zensar Technologies,AWS
-6006951087,Data Engineer (AWSPyspark),Zensar Technologies,PySpark
-6006950996,AI / ML Engineer,Accenture,Deep Learning
-6006950996,AI / ML Engineer,Accenture,GenAI
-6006950742,Senior Data Scientist,Bristlecone,LLM
-6006950508,Lead Azure Data Engineer,Syneos Health,Azure
-6006950391,AI / ML Engineer,Accenture,Deep Learning
-6006950391,AI / ML Engineer,Accenture,GenAI
-6006950269,"Principal Engineer, Data & Agentic AI Engineering",GSK,R
-6006949277,Senior / Principal Generative AI Engineer,Brahma,LangChain
-6006948499,AI / ML Engineer,Accenture,Deep Learning
-6006948499,AI / ML Engineer,Accenture,GenAI
+6006952865,Sr Manager - FDE (Forward Deployed Engineering),Databricks,Databricks
 6006948041,AI / ML Engineer,Accenture,Machine Learning
 6006948041,AI / ML Engineer,Accenture,Deep Learning
 6006948041,AI / ML Engineer,Accenture,GenAI
-6006948021,Java Backend  Power BI Developer - Pune/Vadodara,Capco,Power BI
-6006947913,Custom Software Engineering Lead,Accenture,Azure
-6006946862,TM Data Science,Financial Services,Machine Learning
-6006946859,Custom Software Engineer,Accenture,R
-6006946756,AI / ML Engineer,Accenture,Deep Learning
-6006946756,AI / ML Engineer,Accenture,GenAI
-6006946540,AI / ML Engineer,Accenture,Deep Learning
-6006946540,AI / ML Engineer,Accenture,GenAI
-6006944431,Senior Manager - Applications Development,Marsh McLennan,GenAI
 6006944196,LLM Full Stack Engineer,Accenture,Python
 6006944196,LLM Full Stack Engineer,Accenture,Machine Learning
 6006944196,LLM Full Stack Engineer,Accenture,LLM
-6006944156,"(Ind) Principal, Software Engineer",Walmart,Machine Learning
-6006944126,ESG POD Lead,Capco,Azure
-6006943855,"Lead Software Engineer – Python, AI/Agent",Blue Yonder,Python
-6006943855,"Lead Software Engineer – Python, AI/Agent",Blue Yonder,Azure
-6006943670,AI / ML Engineer,Accenture,Python
-6006943670,AI / ML Engineer,Accenture,Deep Learning
-6006943670,AI / ML Engineer,Accenture,GenAI
-6006942928,AI / ML Engineer,Accenture,Deep Learning
-6006942928,AI / ML Engineer,Accenture,GenAI
-6006942136,Associate - Project Manager,EXL,Power BI
-6006942114,Analytics Manager,Wells Fargo Bank,GenAI
-6006941757,AI / ML Engineer,Accenture,Python
-6006941757,AI / ML Engineer,Accenture,Machine Learning
-6006941757,AI / ML Engineer,Accenture,Deep Learning
-6006941757,AI / ML Engineer,Accenture,GenAI
-6006941794,AI / ML Engineer,Accenture,Deep Learning
-6006941794,AI / ML Engineer,Accenture,GenAI
-6006941737,Data Platform Engineer,Accenture,Machine Learning
-6006941695,Data Platform Engineer,Accenture,Azure
-6006940776,Custom Software Engineer,Accenture,GenAI
-6006940646,Data Platform Engineer,Accenture,Python
-6006939746,Data Analytics,Deutsche Bank,Tableau
-6006939746,Data Analytics,Deutsche Bank,BigQuery
-6006939085,Snowflake Data Engineer Lead,DXC Technology,AWS
-6006938181,Technical Head (Poultry),Nutreco,R
-6006937705,Business Operations Analyst,Clarivate,SQL
-6006937705,Business Operations Analyst,Clarivate,Excel
-6006937705,Business Operations Analyst,Clarivate,Power BI
-6006937681,Analyst - Business Analytics,Sanofi,R
-6006936907,AI / ML Engineer,Accenture,Deep Learning
-6006936907,AI / ML Engineer,Accenture,GenAI
-6006936899,Custom Software Engineering Lead,Accenture,Azure
-6006936181,IT Lead Developer 2-Senior - 2299,Saama Technologies,LLM
-6006936181,IT Lead Developer 2-Senior - 2299,Saama Technologies,GenAI
-6006935034,AI / ML Engineer,Accenture,Python
-6006935034,AI / ML Engineer,Accenture,Deep Learning
-6006935034,AI / ML Engineer,Accenture,GenAI
-6006934770,Senior Analyst - Data Product Engineer,AstraZeneca,AWS
-6006934770,Senior Analyst - Data Product Engineer,AstraZeneca,Databricks
-6006934265,"Technical Lead, Data Scientist",Aera Technology,Machine Learning
 6006932646,AI / ML Engineer,Accenture,Deep Learning
 6006932646,AI / ML Engineer,Accenture,GenAI
-6006931187,Principal Manager-Data Engineering_SUPPORT SERVICES_0759_7506_1080804,Kotak Mahindra Bank,Machine Learning
-6006930874,Power BI Developer,CAI,Power BI
-6006930183,Software Engineer,Microsoft,Azure
-6006928576,I&P GN - Finance – Manager - Process Excellence-PE,Accenture,Power BI
-6006928576,I&P GN - Finance – Manager - Process Excellence-PE,Accenture,Tableau
-6006926085,R&D Engr/Scientist II,Honeywell,R
 6006925776,LLM Operations Engineer,Accenture,LLM
 6006924205,"Manager I, Support Engineering, CORS - Rapid Solutions",Amazon,LLM
-6006923728,AI Architect,iBase-t,Machine Learning
-6006921720,"Director, Model Risk Management Governance Manager",BNY Mellon,Machine Learning
-6006921720,"Director, Model Risk Management Governance Manager",BNY Mellon,GenAI
-6006921720,"Director, Model Risk Management Governance Manager",BNY Mellon,Statistics
-6006918685,Senior Software Engineer,Procore Technologies Construction,LLM
-6006836462,"Advisor, Machine Learning Engineer",Dell,Machine Learning
-6006836498,"Senior Advisor, Machine Learning Engineer",Dell,Machine Learning
-6006820472,Computational Designer,Slate Technologies,Machine Learning
-6006591172,Implementation Manager (Insurance) company only,Staffnixcom,SQL
-6006591172,Implementation Manager (Insurance) company only,Staffnixcom,Excel
-6006480546,Data Analyst,JobsBuddy,SQL
-6006480546,Data Analyst,JobsBuddy,Excel
-6006480546,Data Analyst,JobsBuddy,Power BI
-6006478605,Senior Data Scientist,Koantek,Python
-6006478605,Senior Data Scientist,Koantek,GenAI
-6006478605,Senior Data Scientist,Koantek,Databricks
 6006412501,"Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer, Vice President, Athens",Goldman Sachs,Machine Learning
 6006412372,"Asset & Wealth Management: AI Platform Engineer, Vice President, Athens",Goldman Sachs,Machine Learning
 6006348028,MLOps & Cloud Infrastructure Engineer,Virallens,MLOps
 6006342199,Senior Engineer,Qualcomm,Deep Learning
-6006341883,Research Assistant - Process Technology,PI Industries Ltd,R
-6006341633,Power BI developer,Weekday AI,SQL
-6006341633,Power BI developer,Weekday AI,Power BI
-6006341633,Power BI developer,Weekday AI,Databricks
 6006341718,Technical Program Manager (TPM)_107646,MyCareernet,Python
 6006341718,Technical Program Manager (TPM)_107646,MyCareernet,LLM
 6006341718,Technical Program Manager (TPM)_107646,MyCareernet,Databricks
-6006341534,Databricks Lead Data Engineer,R Systems,Databricks
-6006341534,Databricks Lead Data Engineer,R Systems,R
-6006335017,"Data Engineer I, Business Data Technologies",ADCI HYD 13 SEZ,AWS
 6006334450,"Machine Learning Engineer II, Enki",ADCI - Karnataka,Machine Learning
-6006286065,L1 – Junior Machine Learner,Wonder Worth Solutions,Machine Learning
-6006285934,Agentic AI Evaluation Engineer,EY,GenAI
 6006007096,Senior Machine Learning Engineer - INT ABS - API Business Services,SAP,Machine Learning
-6006007089,Analyst - Business Analytics,Sanofi Group,R
-6006007078,Staff Artificial Intelligence & Machine Learning Engineer,SanDisk,Machine Learning
-6006005692,Data Analyst,Cummins Inc.,Machine Learning
 6006005588,Senior Software Engineer - Google Cloud AI & GenAI,Cognizant,Vertex AI
-6006004840,Power BI Developer,CAI,Power BI
 6006004582,"Manager I, Support Engineering, CORS - Rapid Solutions",Amazon,LLM
-6006004213,"Data Engineer I, DSP Analytics",Amazon,GenAI
 6005808074,"AI Product Engineer – Generative AI, LLMs & Full Stack Development",Mepa2z Llp,Python
 6005808074,"AI Product Engineer – Generative AI, LLMs & Full Stack Development",Mepa2z Llp,LLM
-6005801746,Lead I- ML Engineering,Starcom consulting limited,Machine Learning
-6005801746,Lead I- ML Engineering,Starcom consulting limited,MLOps
-6005801561,AI Engineer – .NET,Ariqt International,LLM
-6005799631,Data Analyst II,Schneider Electric,Python
-6005799631,Data Analyst II,Schneider Electric,Machine Learning
-6005337220,Data Analyst – SQL / Power BI (2–6 Years) – Gurgaon,Seventh Contact Hiring Solutions,SQL
-6005304940,Senior Data Scientist,Kavi Software Technologies Private Limited,Machine Learning
-6005272464,Engineering Product Owner,ZEISS,R
-6005270313,Senior Java Developer (Markets Technology) - Manager,State Street,SQL
-6005270313,Senior Java Developer (Markets Technology) - Manager,State Street,AWS
-6005270313,Senior Java Developer (Markets Technology) - Manager,State Street,Databricks
-6005267102,Data Analyst,Cummins,Machine Learning
+6005801561,AI Engineer,Ariqt International,LLM
 6005263821,Application Support Engineer,Accenture,Python
-6005262291,Analyst - Data Scientist,AstraZeneca,Machine Learning
-6005261548,Senior Analyst,NAB,Excel
-6005258770,Lead Full Stack Developer (Java & ReactJS  Artificial Intelligence) - Assistant Vice President,State Street,SQL
-6005258770,Lead Full Stack Developer (Java & ReactJS  Artificial Intelligence) - Assistant Vice President,State Street,AWS
-6005258770,Lead Full Stack Developer (Java & ReactJS  Artificial Intelligence) - Assistant Vice President,State Street,JavaScript
-6005258158,Senior Executive,EXL,SQL
-6005258158,Senior Executive,EXL,Azure
-6005258158,Senior Executive,EXL,Databricks
-6005258158,Senior Executive,EXL,PySpark
-6005251274,Data Analyst Python,Concentrix,Python
 6005084854,MLops Engineer,Nasugroupcom,LLM
 6005084854,MLops Engineer,Nasugroupcom,GenAI
 6005084854,MLops Engineer,Nasugroupcom,AWS
 6005084854,MLops Engineer,Nasugroupcom,Kubernetes
 6005084854,MLops Engineer,Nasugroupcom,MLOps
-6005010629,Data Analyst / Analytics Developer,CRUX,R
-6005010608,"Sales Analyst - MIS , Excel, SQL",Apna,SQL
-6005010608,"Sales Analyst - MIS , Excel, SQL",Apna,Excel
 6005010361,Senior Software Engineer – Google Cloud AI & GenAI,Cognizant,Vertex AI
-6004792864,Data Analyst,Smiths Group,Power BI
 6004759029,DevOps/MLOps Engineer,CAI,MLOps
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,Python
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,Machine Learning
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,AWS
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,Azure
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,Kubernetes
-6004500555,Senior Generative AI & Machine Learning Engineer,CSHR,Docker
-6004070473,Senior Data Modeler – (OLTP & SQL Server),EVERSANA,SQL
-6004070455,Data Analyst / Analytics Developer,CRUX,Python
-6004070455,Data Analyst / Analytics Developer,CRUX,SQL
-6004070455,Data Analyst / Analytics Developer,CRUX,Power BI
-6003984327,Technical Architect - Enterprise Data Warehouse (EDW) Migration & Modern Data Platform_67304,Cyberidentitysolutions,SQL
-6003984323,Senior LLMOps Engineer,CSO HR Services Pvt. Ltd.,LLM
-6003984280,Data Analyst - SAP Team,Trigent Software Private Limited,Excel
-6003926699,Dot Net Core Developer,Gainwell Technologies LLC,SQL
-6003926699,Dot Net Core Developer,Gainwell Technologies LLC,JavaScript
 6003910769,"Product Manager, Enterprise AI Solutions",Techdome,LLM
 6003910769,"Product Manager, Enterprise AI Solutions",Techdome,GenAI
 6003910769,"Product Manager, Enterprise AI Solutions",Techdome,Azure
-6003901816,Senior BI Developer (Tableau / Apache Superset) Mahape Navi Mumbai,Talent Leads Consultants,SQL
-6003901816,Senior BI Developer (Tableau / Apache Superset) Mahape Navi Mumbai,Talent Leads Consultants,Tableau
 6003901232,"Staff, Machine Learning Engineer",Walmart,Machine Learning
-6003674609,IT&Data Vunerability Analyst,Infosys,Python
 6003674374,"AI / ML Engineer (AWS AI Services, 13 yrs)",Archer,Deep Learning
 6003674374,"AI / ML Engineer (AWS AI Services, 13 yrs)",Archer,GenAI
 6003674374,"AI / ML Engineer (AWS AI Services, 13 yrs)",Archer,AWS
-6003497373,"Sales Analyst - MIS , Excel, SQL",Apna,SQL
-6003497373,"Sales Analyst - MIS , Excel, SQL",Apna,Excel
-6003162469,"Expert, Data Scientist",Schneider Electric,Machine Learning
-6002812918,"AI Engineer – GenAI, RAG & Agentic AI",ETT CareerMove,Python
 6002736586,AI and Machine Learning Engineer,Hewlett Packard Enterprise,Machine Learning
-6002733409,Principal Quality Architect,NewVison,LLM
-6002733409,Principal Quality Architect,NewVison,GenAI
 6002731949,Lead Engineer - R01574792,Brillio,JavaScript
 6002731949,Lead Engineer - R01574792,Brillio,Kubernetes
 6002731949,Lead Engineer - R01574792,Brillio,Docker
-6002724140,"Sr PMT - AI Tools, International Seller Services",Amazon,GenAI
 6002538601,Senior Machine Learning/Computer Vision Engineer,Parallel,Machine Learning
 6002499766,MathCo - Solutions Manager - CPG,MathCo,GenAI
 6002220780,"Senior Analyst, EDT Data Operations",Stryker,Azure
@@ -341,67 +595,59 @@ job_id,title,company,skill
 6002219501,Senior AI ML Applications Developer - Assistant Vice President,Citigroup,Machine Learning
 6002219501,Senior AI ML Applications Developer - Assistant Vice President,Citigroup,NLP
 6002219501,Senior AI ML Applications Developer - Assistant Vice President,Citigroup,LLM
-6002218516,"Sr PMT - AI Tools, International Seller Services",Amazon,GenAI
-6002068587,IT Delivery,Infosys Limited,SQL
 6002068576,AI / Gen AI / Agentic AI Engineer (Immediate Joiner),ascendion,Python
 6002068576,AI / Gen AI / Agentic AI Engineer (Immediate Joiner),ascendion,GenAI
 6002068576,AI / Gen AI / Agentic AI Engineer (Immediate Joiner),ascendion,LangChain
-6002066094,Data Analyst,Optiminastic Infomedia Pvt Ltd,SQL
-6002066094,Data Analyst,Optiminastic Infomedia Pvt Ltd,Excel
-6002066022,ML Systems Engineer,Umanist Staffing LLC,Machine Learning
-6002066025,"Lead Engineer, Production ML & Model Reliability",Umanist Staffing LLC,Machine Learning
-6001454810,Senior Artificial Intelligence/Machine Learning Engineer,Jobgether,Machine Learning
+6001457047,Sr. Azure Database Developer,Artic Consulting,SQL
+6001457047,Sr. Azure Database Developer,Artic Consulting,Power BI
+6001457047,Sr. Azure Database Developer,Artic Consulting,Azure
 6001454474,Senior Vice President,NAB,Excel
-6001451866,Senior Application Solution Developer,Oracle,SQL
-6001451866,Senior Application Solution Developer,Oracle,PySpark
 6001449589,Staff AI Engineer,GE Vernova,Machine Learning
-6001443468,"Senior Advisor, Machine Learning Engineer",Dell Technologies,Machine Learning
-6001441901,Lead Analyst,CGI,Python
-6001441901,Lead Analyst,CGI,PySpark
+6001448214,Packaged/SaaS Application Engineer,Accenture,AWS
 6001438513,"Engineer Principal, Artificial Intelligence -14 Years- Pune",FIS Capital Markets,Machine Learning
-6001438278,"Advisor, Machine Learning Engineer",Dell Technologies,Machine Learning
 6001438021,LLM Full Stack Engineer,Accenture,LLM
 6001437893,Tech Lead - Data Scientist,Johnson Controls,LLM
 6001437893,Tech Lead - Data Scientist,Johnson Controls,Azure
 6001434818,LLM Full Stack Engineer,Accenture,LLM
+6001433779,LLM Full Stack Engineer,Accenture,Python
+6001433779,LLM Full Stack Engineer,Accenture,LLM
+6001433779,LLM Full Stack Engineer,Accenture,Databricks
 6001432704,"Senior Analyst, EDT Data Operations",Stryker,Azure
 6001427994,Senior Artificial Intelligence/Machine Learning Engineer,Ciklum,Machine Learning
-6001244738,Java AI Engineer,Deqode,AWS
 6001244707,Python With Ai ml,VY SYSTEMS PRIVATE LIMITED,Python
+6001244738,Java AI Engineer,Deqode,AWS
 6000805830,Data Scientist,Mondelez International,R
 6000805828,Senior Data Scientist,Mondelez International,R
+6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,Python
+6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,GenAI
+6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,Databricks
 6000805122,Data Scientist,Kyndryl,Machine Learning
 6000805122,Data Scientist,Kyndryl,NLP
 6000805122,Data Scientist,Kyndryl,GenAI
 6000805122,Data Scientist,Kyndryl,MLOps
-6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,Python
-6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,GenAI
-6000805266,"Senior Data Engineer - Databricks, dbt & GenAI",Kyndryl,Databricks
 6000795704,SPE-Performing Servicing,Cognizant,Excel
-6000794968,Director - Machine Learning Engineering,Capital One,Machine Learning
-6000794965,Senior Director - Machine Learning Engineering,Capital One,Machine Learning
 6000772520,Gen AI Curriculum and Systems Engineer,r3 Consultant,GenAI
 6000591475,AI/ML developer,Infinexus online Pvt Ltd,Python
 6000591475,AI/ML developer,Infinexus online Pvt Ltd,LLM
-5999941523,AI/ML & Data Scientist/ Engineer,Jobgether,Machine Learning
 5999940451,Measurement and Report Associate Manager,Accenture,LLM
-5999940062,Custom Software Engineer,Accenture,R
-5999938087,Principal Data Scientist,Jobgether,Machine Learning
 5999937633,Data Science Operations / ML Ops Engineer,INTECH Process Automation,Machine Learning
 5999937633,Data Science Operations / ML Ops Engineer,INTECH Process Automation,MLOps
-5999933906,Senior Machine Learning Engineer,Jobgether,Machine Learning
 5999932870,Packaged/SaaS Application Engineer,Accenture,Azure
 5999932870,Packaged/SaaS Application Engineer,Accenture,Databricks
+5999930232,LLM Full Stack Engineer,Accenture,Python
+5999930232,LLM Full Stack Engineer,Accenture,LLM
+5999930232,LLM Full Stack Engineer,Accenture,Databricks
 5999930065,AI / ML Engineer,Accenture,Python
 5999930065,AI / ML Engineer,Accenture,Deep Learning
 5999930065,AI / ML Engineer,Accenture,GenAI
 5999927565,Measurement and Report Specialist,Accenture,LLM
-5999927348,Principal Machine Learning Engineer,Jobgether,Machine Learning
 5999924311,MLOps Engineer (ML Platform | Industrial AI Workforce) - Bengaluru,Recruitingbond,MLOps
-5999922160,Senior Data Scientist,Jobgether,Machine Learning
 5999921029,Senior,BSR & Co,Python
 5999921029,Senior,BSR & Co,Databricks
 5999916350,Measurement and Report Associate Manager,Accenture,LLM
+5999915620,LLM Full Stack Engineer,Accenture,Python
+5999915620,LLM Full Stack Engineer,Accenture,LLM
+5999915620,LLM Full Stack Engineer,Accenture,Databricks
 5999912732,Practice Lead – Data Engineering (Snowflake/Databricks),Systango,Databricks
 5999911606,AI / ML Engineer,Accenture,Python
 5999911606,AI / ML Engineer,Accenture,Deep Learning
@@ -426,8 +672,6 @@ job_id,title,company,skill
 5999171648,Senior AI Applications Developer - Assistant Vice President,Citigroup,LLM
 5999169767,"Applied GenAI Engineer, RAG and LLM Applications",Whitecrow Research,GenAI
 5999168383,Senior AI Engineer,Officeworks,Machine Learning
-5999168377,Principal Architect,"DKS Sports, an Agentic Capability Center ",Azure
-5999168377,Principal Architect,"DKS Sports, an Agentic Capability Center ",Kubernetes
 5999167849,AI Engineer,Officeworks,Machine Learning
 5999167849,AI Engineer,Officeworks,LLM
 5998938912,Python Developer,Multihealthcare Technology,Python
@@ -435,15 +679,10 @@ job_id,title,company,skill
 5998470357,Sr. Azure Database Developer,Artic Consulting,SQL
 5998470357,Sr. Azure Database Developer,Artic Consulting,Power BI
 5998470357,Sr. Azure Database Developer,Artic Consulting,Azure
-5998252531,Databricks COE,Acme Services Private Limited,Databricks
-5998148749,Data Scientist,London Stock Exchange Group,Deep Learning
-5998148749,Data Scientist,London Stock Exchange Group,NLP
 5998146052,DataOps - Solution Architect,Sigmoid,Databricks
 5998146052,DataOps - Solution Architect,Sigmoid,MLOps
 5998145857,Test Analyst - AI Assurance,Hexaware,Python
 5998145857,Test Analyst - AI Assurance,Hexaware,GenAI
-5998144768,Senior Software Engineer,Lowe's Home Centers,Machine Learning
-5998144708,Senior Director - Machine Learning Engineering,Capital One,Machine Learning
 5998139994,AI / ML Engineer,Accenture,Deep Learning
 5998139994,AI / ML Engineer,Accenture,GenAI
 5998138518,Principal Machine Learning Engineer,Veralto,Machine Learning
@@ -452,7 +691,8 @@ job_id,title,company,skill
 5998126851,Senior AI/ML Engineer - R01574591,Brillio,TensorFlow
 5998126851,Senior AI/ML Engineer - R01574591,Brillio,PyTorch
 5998126851,Senior AI/ML Engineer - R01574591,Brillio,R
-5998121218,Machine Learning Engineer,Jobgether,Machine Learning
+5998123609,Full Stack Engineer,Accenture,Python
+5998123609,Full Stack Engineer,Accenture,Machine Learning
 5998115992,Cloud Services Engineer,Accenture,Python
 5998114941,"Principal Machine Learning Engineer, ITC",Nike,Machine Learning
 5998112552,AI / ML Engineer,Accenture,Deep Learning
@@ -468,92 +708,52 @@ job_id,title,company,skill
 5997830087,Distinguished Machine Learning Engineer,Walmart Global Tech India,Deep Learning
 5997830087,Distinguished Machine Learning Engineer,Walmart Global Tech India,GenAI
 5997830087,Distinguished Machine Learning Engineer,Walmart Global Tech India,Statistics
-5997134409,Senior Machine Learning Engineer,Veralto,Machine Learning
 5997134407,Principal Machine Learning Engineer,Veralto,Machine Learning
-5997133457,Machine Learning Engineer Expert,SAP,Machine Learning
 5997133014,"Principal Machine Learning Engineer, ITC",Nike,Machine Learning
 5997131297,Principal Data Engineer,Autodesk,Machine Learning
-5997131125,"Software Dev Engineer II, Minerva",Amazon,Machine Learning
 5996916368,Gen AI Engineer,Artech Infosystems Private Limited,Python
 5996916368,Gen AI Engineer,Artech Infosystems Private Limited,GenAI
 5996912833,AI Engineer Specialist (Level II),Papigen,Python
-5996912854,AI Developer II (Azure AI / LLMs / MLOps),Papigen,Power BI
-5996912854,AI Developer II (Azure AI / LLMs / MLOps),Papigen,Machine Learning
-5996912854,AI Developer II (Azure AI / LLMs / MLOps),Papigen,Azure
-5996912854,AI Developer II (Azure AI / LLMs / MLOps),Papigen,MLOps
 5996474926,GenAI Engineer,Evnek Technologies Pvt Ltd,GenAI
 5996474926,GenAI Engineer,Evnek Technologies Pvt Ltd,Azure
 5996474926,GenAI Engineer,Evnek Technologies Pvt Ltd,Databricks
-5996270233,AI Copilot Studio Developer,Topcoder,Machine Learning
-5996270233,AI Copilot Studio Developer,Topcoder,Azure
-5996270233,AI Copilot Studio Developer,Topcoder,Databricks
-5996265041,Senior Software Engineer (Machine Learning),Jobgether,Machine Learning
 5996260435,DataOps / MLOps Engineer II,Sigmoid,MLOps
 5996248109,"Software Development Engineer II, Fullstack - GenAI",JioStar,GenAI
-5996247142,"ML Ops Engineer IV, Data",ACV Auctions,Machine Learning
 5996026966,Python with Ai/Ml/Agenti Ai,VY SYSTEMS PRIVATE LIMITED,Python
 5996026942,"Data Engineer (Python, LLM)",Staffnixcom,Python
 5996026942,"Data Engineer (Python, LLM)",Staffnixcom,LLM
 5996026928,"Senior Data Engineer (Python, LLM",Staffnixcom,Python
-5995981365,"FBS AI Engineer, Assoc",Capgemini,Machine Learning
 5995981346,"FBS AI Engineer, Assoc",Capgemini,Machine Learning
+5995981365,"FBS AI Engineer, Assoc",Capgemini,Machine Learning
 5995792774,Solution Lead,PrimeTalentBridge,Machine Learning
 5995792774,Solution Lead,PrimeTalentBridge,GenAI
 5995665890,GenAI Engineer (Architect),Cognizant,LLM
-5995665838,Gen AI Engineer in QEA,Cognizant,GCP
 5995521933,Generative AI Architect/AI Architect,Rapsys Technologies Pte Ltd.,Python
 5995521933,Generative AI Architect/AI Architect,Rapsys Technologies Pte Ltd.,GenAI
 5995405742,Lead GenAI Engineer,ascendion,GenAI
 5995405742,Lead GenAI Engineer,ascendion,LangChain
-5995403606,Senior Machine Learning RecSys Engineer (7 yrs),Orbion Infotech,Machine Learning
-5995403606,Senior Machine Learning RecSys Engineer (7 yrs),Orbion Infotech,MLOps
 5995398754,MLOps Engineer,DBTECH,Machine Learning
 5995398754,MLOps Engineer,DBTECH,MLOps
 5995398753,AI/ML Engineer,DBTECH,Machine Learning
 5995398753,AI/ML Engineer,DBTECH,Deep Learning
 5995257221,Solution Architect,Koantek,Databricks
 5994800775,Staff Applications Engineer,Lattice Malaysia,R
-5994798099,Associate Director - AI/ML Engineer,BSR & Co,MLOps
 5994794317,AADC-Industry & Function-AI & Data-CMT Hi-Tech-Manager,Accenture,GenAI
 5994794317,AADC-Industry & Function-AI & Data-CMT Hi-Tech-Manager,Accenture,MLOps
 5994726590,"FBS AI Engineer, Assoc",Capgemini,Machine Learning
-5994603467,AI and Machine Learning Engineer Intern,SDM Technology,Python
-5994603467,AI and Machine Learning Engineer Intern,SDM Technology,Machine Learning
-5994603467,AI and Machine Learning Engineer Intern,SDM Technology,NumPy
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,Python
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,SQL
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,Machine Learning
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,LLM
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,GenAI
 5994593624,Lead Python,VY SYSTEMS PRIVATE LIMITED,LangChain
-5994548667,Sr ML Engineer,MiQ,Machine Learning
 5994548384,"AM&C-Gen AI, Software Engineer III",Deloitte,Python
 5994548384,"AM&C-Gen AI, Software Engineer III",Deloitte,LLM
-5994267424,Lead Platform Engineer,"DKS Sports, an Agentic Capability Center ",Azure
-5994267424,Lead Platform Engineer,"DKS Sports, an Agentic Capability Center ",Kubernetes
-5994267424,Lead Platform Engineer,"DKS Sports, an Agentic Capability Center ",MLOps
-5994081964,Data Scientist / Machine Learning Engineer,Zorba Consulting India,Python
-5994081964,Data Scientist / Machine Learning Engineer,Zorba Consulting India,Machine Learning
-5993626851,AI / ML Data Scientist II,The Nielsen Company,Machine Learning
-5993599116,Data Scientist,Vrinda International,Machine Learning
-5993599056,Data Scientist,Koantek,Python
-5993599056,Data Scientist,Koantek,SQL
-5993599056,Data Scientist,Koantek,NLP
-5993599056,Data Scientist,Koantek,GenAI
-5993599056,Data Scientist,Koantek,Databricks
-5993599056,Data Scientist,Koantek,PySpark
-5993599056,Data Scientist,Koantek,Pandas
-5993599057,Senior Data Scientist,Koantek,Python
-5993599057,Senior Data Scientist,Koantek,NLP
-5993599057,Senior Data Scientist,Koantek,GenAI
-5993599057,Senior Data Scientist,Koantek,Databricks
 5993521024,AI / ML Engineer,Accenture,Machine Learning
 5993521024,AI / ML Engineer,Accenture,Deep Learning
 5993521024,AI / ML Engineer,Accenture,GenAI
 5993357038,AI Engineer,DHL,Python
 5993357038,AI Engineer,DHL,GenAI
-5993356804,Software Development Engineer in Test (SDET),Align Technology,Machine Learning
-5993036111,Software Engineer II - AI/ML Infrastructure CoreAI,Microsoft Corporation,Azure
 5992572380,AI / ML Engineer,Accenture,Machine Learning
 5992572380,AI / ML Engineer,Accenture,Deep Learning
 5992572380,AI / ML Engineer,Accenture,GenAI
@@ -561,86 +761,29 @@ job_id,title,company,skill
 5992571370,AADC-Industry & Function-AI & Data-CMT Hi-Tech-Consultant,Accenture,SQL
 5992571370,AADC-Industry & Function-AI & Data-CMT Hi-Tech-Consultant,Accenture,GenAI
 5992571370,AADC-Industry & Function-AI & Data-CMT Hi-Tech-Consultant,Accenture,Statistics
-5992570417,Senior Platform Engineer,GSK,BigQuery
-5992570417,Senior Platform Engineer,GSK,Vertex AI
-5992570283,Senior Solutions Engineer,Databricks,Databricks
-5992560244,Senior Solutions Engineer,Databricks,Databricks
-5992559654,AI and Machine Learning Engineering,Hewlett Packard Enterprise,Machine Learning
-5992555326,Senior Solutions Engineer,Databricks,Databricks
 5992553398,LLM Model Developer,Accenture,LLM
 5992553398,LLM Model Developer,Accenture,GenAI
-5992552609,LLM Operations Engineer,Accenture,Machine Learning
-5992552609,LLM Operations Engineer,Accenture,LLM
 5992551080,AI / ML Engineer,Accenture,Machine Learning
 5992551080,AI / ML Engineer,Accenture,Deep Learning
 5992551080,AI / ML Engineer,Accenture,GenAI
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,Python
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,SQL
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,Azure
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,GCP
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,LangChain
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,OpenAI
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,Kubernetes
-5992550492,AADC-Industry & Function-AI & Data-Retail-Consultant 13,Accenture,Vertex AI
 5992335423,Principal GenAI & Agentic AI Engineer,Sabre,LLM
 5992335423,Principal GenAI & Agentic AI Engineer,Sabre,GenAI
-5992088135,Senior ML Engineering Specialist,SAP,Machine Learning
-5992086146,Machine Learning Engineer,CAI,Machine Learning
-5991932945,Full Stack Developer Python (AI/ML),Emerson,Python
-5991932945,Full Stack Developer Python (AI/ML),Emerson,SQL
+5991932996,"Astronomer (Airflow, ETL)",Infosys Limited,Python
 5991932968,AI Engineer,ascendion,Python
 5991932968,AI Engineer,ascendion,Azure
 5991932968,AI Engineer,ascendion,LangChain
-5991932996,"Astronomer (Airflow, ETL)",Infosys Limited,Python
 5991346216,Senior / Lead MLOps Engineer (Snowflake),Anblicks,Python
 5991346216,Senior / Lead MLOps Engineer (Snowflake),Anblicks,Machine Learning
 5991346216,Senior / Lead MLOps Engineer (Snowflake),Anblicks,MLOps
 5991344540,MLOps Platform Engineer - Mid Level,BMW TechWorks,Machine Learning
 5991344540,MLOps Platform Engineer - Mid Level,BMW TechWorks,MLOps
-5991343682,Software Engineer II - AI/ML Infrastructure CoreAI,Microsoft,Azure
 5991343659,Associate Lead Data Scientist - AI Engineer,Sigmoid,GenAI
-5991339263,Director - Machine Learning Engineering,Capital One,Machine Learning
-5991339251,Sr. Lead AI Engineer- 10 Years,FIS Capital Markets,Machine Learning
-5991338029,Machine Learning Engineer,CAI,Machine Learning
 5991330713,AI Architect,Accenture,LLM
 5991328879,AI Architect,Accenture,LLM
 5991328879,AI Architect,Accenture,Databricks
 5991320039,"Systems Engineer - GenAI, Automation and Storage",Hewlett Packard Enterprise,GenAI
-5991318935,Databricks AI & Analytics Specialist,USEReady Technology,Machine Learning
-5991318935,Databricks AI & Analytics Specialist,USEReady Technology,Databricks
-5991074581,Senior Data Scientist,Oceaneering,Machine Learning
-5990940299,Java Backend Engineer,Clann Staffing,OpenAI
-5990728572,Senior Software Engineer (Databricks)),Burns & McDonnell,Databricks
 5990726217,Data Quality Tech Lead VP,Citigroup,GenAI
-5990725273,"Risk Analyst II, Account Integrity",Amazon,Machine Learning
-5990725055,"Manager II, Risk Mining, Account Integrity",Amazon,Machine Learning
-5990429192,"Senior, Technical Lead (JAVA | TELECOM )",Colt Technology Services,Azure
 5989984394,Full Stack AI Engineer (Agentic AI & GenAI),Vrinda International,GenAI
-5989813460,AI Architect,Accenture,Machine Learning
-5989813460,AI Architect,Accenture,LLM
-5989813460,AI Architect,Accenture,Databricks
-5989809392,AI Infrastructure Architect,Accenture,Azure
-5989809392,AI Infrastructure Architect,Accenture,OpenAI
-5989809291,"Senior Specialist, Data Science - AI Engineer, Agentic Products",MSD,LLM
-5989809220,Engineer – SAP Fiori & BTP Development,Renault Group,JavaScript
-5989809076,Software Development Engineer,Accenture,LLM
-5989807847,GCP Data Engineer - Consultant,BSR & Co,SQL
-5989807847,GCP Data Engineer - Consultant,BSR & Co,GCP
-5989807847,GCP Data Engineer - Consultant,BSR & Co,BigQuery
-5989798916,LLM Full Stack Engineer,Accenture,LLM
-5989798916,LLM Full Stack Engineer,Accenture,AWS
-5989791972,LLM Full Stack Engineer,Accenture,Python
-5989791972,LLM Full Stack Engineer,Accenture,LLM
-5989791972,LLM Full Stack Engineer,Accenture,Azure
-5989791231,Application Support Engineer,Accenture,GenAI
-5989784317,LLM Full Stack Engineer,Accenture,Python
-5989784317,LLM Full Stack Engineer,Accenture,LLM
-5989605189,AI Quality Engineer,Techjays,Python
-5989605189,AI Quality Engineer,Techjays,SQL
-5989605189,AI Quality Engineer,Techjays,LLM
-5989605189,AI Quality Engineer,Techjays,JavaScript
-5989549907,Databrick Solution Architect,Weekday AI,Databricks
-5989549938,Databrick Solution Architect,Weekday AI,Databricks
 5989549964,AI Application Engineer,Infosys,Python
 5989549964,AI Application Engineer,Infosys,AWS
 5989549964,AI Application Engineer,Infosys,Azure
@@ -654,46 +797,15 @@ job_id,title,company,skill
 5989550047,React.js Developer - Azure GenAI,Capgemini,Azure
 5989550047,React.js Developer - Azure GenAI,Capgemini,OpenAI
 5989550047,React.js Developer - Azure GenAI,Capgemini,R
-5989549823,Databrick Solution Architect,Weekday AI,Databricks
-5989549704,"Senior Compiler Engineer, Machine Learning – GPU",NVIDIA,Machine Learning
-5989549704,"Senior Compiler Engineer, Machine Learning – GPU",NVIDIA,Deep Learning
-5989549793,Databrick Solution Architect,Weekday AI,Databricks
-5989549562,"Large Language Model Architect (Databricks, 13 yrs)",Archer,Machine Learning
-5989549562,"Large Language Model Architect (Databricks, 13 yrs)",Archer,LLM
-5989549562,"Large Language Model Architect (Databricks, 13 yrs)",Archer,Databricks
-5989516615,Databrick Solution Architect,Weekday AI,Databricks
-5989224820,Senior Platform Engineering Specialist Go/TypeScript/NodeJS (7-12 Yrs),SAP,LLM
-5989222309,Software Data Engineer Application Development - Python/SQL/AWS/API - Redshift/Snowflake/Postgres - React/Angular - 8 to 11 years - Bangalore,Cisco,GenAI
-5989023586,Data Scientist-Artificial Intelligence,IBM,Machine Learning
-5989023586,Data Scientist-Artificial Intelligence,IBM,Deep Learning
-5989023586,Data Scientist-Artificial Intelligence,IBM,LLM
-5988852778,Lead AI Architect,LatentBridge,LLM
-5988852778,Lead AI Architect,LatentBridge,Azure
-5988852778,Lead AI Architect,LatentBridge,R
-5988302637,LLM Full Stack Engineer,Accenture,LLM
-5988277400,LLM Full Stack Engineer,Accenture,LLM
-5988274200,AADC-Industry & Function-AI & Data-FS Banking-Consultant,Accenture,Statistics
-5988273953,LLM Operations Engineer,Accenture,Machine Learning
-5988273953,LLM Operations Engineer,Accenture,LLM
-5988270741,LLM Full Stack Engineer,Accenture,LLM
-5988266715,LLM Full Stack Engineer,Accenture,LLM
 5988264629,AI / ML Engineer,Accenture,Machine Learning
 5988264629,AI / ML Engineer,Accenture,Deep Learning
 5988264629,AI / ML Engineer,Accenture,GenAI
-5988264593,LLM Full Stack Engineer,Accenture,LLM
 5988263428,Associate Architect - Machine Learning (AWS Connect),Quantiphi,Excel
 5988263428,Associate Architect - Machine Learning (AWS Connect),Quantiphi,Machine Learning
 5988263428,Associate Architect - Machine Learning (AWS Connect),Quantiphi,AWS
-5988259462,LLM Full Stack Engineer,Accenture,LLM
 5988183892,MLOps Engineer,Training Basket,Machine Learning
 5987987505,Senior Software Engineer – QA Automation (AI/GenAI),TalentRise International,LLM
-5987986482,Backend Developer,MindBridge,AWS
-5987984999,Chief Engineer - Artificial Intelligence,MindBridge,LLM
-5987983604,Generative AI Engineer,Career Guidance Technologies,OpenAI
 5987836147,Senior AI Tester,HID,LLM
-5987836081,Sr. Architect,Cognizant,GenAI
-5987836081,Sr. Architect,Cognizant,AWS
-5987836081,Sr. Architect,Cognizant,Azure
 5987835625,AI/ML Engineer (f/m/x),Sii Poland,GenAI
 5987239818,Senior AI Developer / GenAI Engineer,LTM,Python
 5987239818,Senior AI Developer / GenAI Engineer,LTM,LLM
@@ -706,43 +818,22 @@ job_id,title,company,skill
 5986479472,Senior Delivery leader,EXL,GenAI
 5986479472,Senior Delivery leader,EXL,Databricks
 5986462721,AI Infrastructure Architect,Accenture,Azure
-5986177012,Software Engineer - AI agents & LLM Engineering,Zuper,LLM
 5985835823,"Software Engineer, GenAI Engineering (Pega Developer CSA, CSSA)",Pegasystems,GenAI
-5985416159,Solution Architect,Koantek,Databricks
 5985416157,Solution Architect,Koantek,Databricks
+5985416159,Solution Architect,Koantek,Databricks
 5985416156,Solution Architect,Koantek,Databricks
-5984919894,SSE/Lead- Databricks AI,Us: CLOUDSUFI,NLP
-5984916404,Senior AI Engineer- Data,NewVison,LLM
-5984916404,Senior AI Engineer- Data,NewVison,GenAI
-5984916404,Senior AI Engineer- Data,NewVison,Azure
-5984902657,Senior AI Engineer- Data,NewVison,LLM
-5984902657,Senior AI Engineer- Data,NewVison,GenAI
-5984902657,Senior AI Engineer- Data,NewVison,Azure
-5984902657,Senior AI Engineer- Data,NewVison,LangChain
-5984679567,Lead AI Engineer â Agentic AI | LLM | Python,NeoGenCode Technologies Pvt Ltd,Python
-5984679567,Lead AI Engineer â Agentic AI | LLM | Python,NeoGenCode Technologies Pvt Ltd,LLM
-5983879627,LLM Engineer,Saksoft Limited,Python
-5983879627,LLM Engineer,Saksoft Limited,Machine Learning
-5983879627,LLM Engineer,Saksoft Limited,LLM
 5983879622,Senior AI Developer / GenAI Engineer,LTM,Python
 5983879622,Senior AI Developer / GenAI Engineer,LTM,GenAI
 5983879622,Senior AI Developer / GenAI Engineer,LTM,Azure
 5983879622,Senior AI Developer / GenAI Engineer,LTM,LangChain
 5983879622,Senior AI Developer / GenAI Engineer,LTM,OpenAI
 5983879622,Senior AI Developer / GenAI Engineer,LTM,MLOps
-5983879625,LLM Engineer,Saksoft Limited,Python
-5983879625,LLM Engineer,Saksoft Limited,Machine Learning
-5983879625,LLM Engineer,Saksoft Limited,LLM
 5983461007,Application Lead,Accenture,Python
 5983461007,Application Lead,Accenture,GenAI
-5983169087,Lead Software Engineer - Python - GenAI,JPMorgan Chase,Python
-5983169087,Lead Software Engineer - Python - GenAI,JPMorgan Chase,GenAI
-5983003342,"Principal, MLOps Engineer",Schneider Electric,MLOps
 5982731718,"GenAI / Agentic AI Engineer, AICC",Hitachi,GenAI
 5982605981,"Technical Product Manager – Generative AI (LLM, RAG & AI Agents)",Techdome,LLM
 5982605981,"Technical Product Manager – Generative AI (LLM, RAG & AI Agents)",Techdome,GenAI
 5982605981,"Technical Product Manager – Generative AI (LLM, RAG & AI Agents)",Techdome,Azure
-5981951911,RIS AMS Solution Architect - AI Validation & ERP Integration Sr Manager,Accenture,LLM
 5981932053,Senior Software Engineer - NodeJS/GenAI,Thomson Reuters,LLM
 5981932053,Senior Software Engineer - NodeJS/GenAI,Thomson Reuters,JavaScript
 5981930567,Custom Software Engineer,Accenture,Python
@@ -764,7 +855,6 @@ job_id,title,company,skill
 5979858792,"Group Lead, AI & MLE Ops",Kraft Heinz,MLOps
 5978650621,Assistant Manager,EXL,Databricks
 5978632700,GenAI Engineer,UptimeAI,GenAI
-5978298938,Senior Data Scientist,Michelin,GenAI
 5978298996,MLOPS Engineer,Cognizant,AWS
 5978298996,MLOPS Engineer,Cognizant,Azure
 5978298996,MLOPS Engineer,Cognizant,GCP
@@ -773,54 +863,28 @@ job_id,title,company,skill
 5978298996,MLOPS Engineer,Cognizant,Kubernetes
 5978298996,MLOPS Engineer,Cognizant,Vertex AI
 5978298996,MLOPS Engineer,Cognizant,MLOps
+5978298938,Senior Data Scientist,Michelin,GenAI
 5978298898,Data Scientist,loanDNA,Machine Learning
 5978298913,Principal Site Reliability Engineer,Oracle,Kubernetes
 5978298913,Principal Site Reliability Engineer,Oracle,Docker
 5978298614,AI Architect,Deloitte,GenAI
 5978014704,Operations Manager 7,U.S. Bank,Excel
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,Python
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,LLM
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,AWS
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,TensorFlow
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,PyTorch
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,LangChain
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,OpenAI
-5977812122,MLOps/DevOps/CloudOps,Infosys Limited,MLOps
-5977812115,MLOps/DevOps/CloudOps,Infosys Limited,Python
-5977812115,MLOps/DevOps/CloudOps,Infosys Limited,Machine Learning
-5977812115,MLOps/DevOps/CloudOps,Infosys Limited,AWS
-5977812115,MLOps/DevOps/CloudOps,Infosys Limited,Kubernetes
-5977812115,MLOps/DevOps/CloudOps,Infosys Limited,MLOps
-5977812107,MLOps/DevOps/CloudOps,Infosys Limited,Python
-5977812107,MLOps/DevOps/CloudOps,Infosys Limited,AWS
-5977812107,MLOps/DevOps/CloudOps,Infosys Limited,Databricks
-5977812107,MLOps/DevOps/CloudOps,Infosys Limited,Docker
-5977812107,MLOps/DevOps/CloudOps,Infosys Limited,MLOps
 5977570770,GenAI Engineer – Full Stack,Evnek Technologies Pvt Ltd,Python
 5977570770,GenAI Engineer – Full Stack,Evnek Technologies Pvt Ltd,GenAI
 5977570756,MLOps Engineer (GCP  Harness),Vrinda International,Machine Learning
 5977570756,MLOps Engineer (GCP  Harness),Vrinda International,GCP
 5977570756,MLOps Engineer (GCP  Harness),Vrinda International,MLOps
+5977346077,DE&A - AIML - ML Ops (Azure),Zensar Technologies,Python
+5977346077,DE&A - AIML - ML Ops (Azure),Zensar Technologies,Azure
+5977346077,DE&A - AIML - ML Ops (Azure),Zensar Technologies,Databricks
+5977346077,DE&A - AIML - ML Ops (Azure),Zensar Technologies,PySpark
+5977346077,DE&A - AIML - ML Ops (Azure),Zensar Technologies,MLOps
 5977318277,Operations Manager 7,U.S. Bank,Excel
-5976384495,Senior Machine learning Engineer,Bosch Group,Machine Learning
-5976384495,Senior Machine learning Engineer,Bosch Group,Deep Learning
-5976089513,Data Architect,Ascentt,Machine Learning
-5976089513,Data Architect,Ascentt,GenAI
-5976089430,Data Architect,Ascentt,Machine Learning
-5976089430,Data Architect,Ascentt,GenAI
-5975738344,MLOps Engineer,Infosys Limited,Machine Learning
-5975738344,MLOps Engineer,Infosys Limited,MLOps
 5975250930,Fullstack AI Engineer,Digit88 Technologies,GenAI
-5974646090,MLOps Engineer,Infosys Limited,Machine Learning
-5974646090,MLOps Engineer,Infosys Limited,MLOps
 5974351851,Analyst I Software Engineering (Full Stack Java Developer),DXC Technology,SQL
 5973092834,AI / ML Engineer,Accenture,Machine Learning
 5973092834,AI / ML Engineer,Accenture,Deep Learning
 5973092834,AI / ML Engineer,Accenture,GenAI
-5972907080,AI Technical Project Manager (L3),Talent Join,AWS
-5972907080,AI Technical Project Manager (L3),Talent Join,Azure
-5972907080,AI Technical Project Manager (L3),Talent Join,OpenAI
-5972907080,AI Technical Project Manager (L3),Talent Join,MLOps
 5972408674,"Full Stack GenAI Engineer – React, Python & Agentic AI",Diensten Tech Limited,Python
 5972408674,"Full Stack GenAI Engineer – React, Python & Agentic AI",Diensten Tech Limited,GenAI
 5972408640,Senior Python Backend Engineer – GenAI & Agentic AI,Diensten Tech Limited,Python
@@ -835,11 +899,9 @@ job_id,title,company,skill
 5972375113,Data Science – AI (DS AI),Zorba Consulting India,Machine Learning
 5971880568,Software Development Engineer II - FullStack GenAI,JioStar,GenAI
 5971878373,Senior Software Development Engineer - FullStack GenAI,JioStar,GenAI
-5971877680,Architect - AI Infrastructure,EXL,NLP
 5971865626,AI Infrastructure Architect,Accenture,AWS
 5971863263,Lead Skywise Engineer,Airbus,Machine Learning
 5971629552,Senior AI Engineer,Cephas Consultancy Services Private Limited,Azure
-5970900947,AI Engineer - Agentic AI / GenAI,SecNinjaz Technologies LLP,GenAI
 5970567841,Senior Software Engineer,Bajaj Finance,GenAI
 5970567841,Senior Software Engineer,Bajaj Finance,Azure
 5970567841,Senior Software Engineer,Bajaj Finance,OpenAI
@@ -849,63 +911,24 @@ job_id,title,company,skill
 5970542459,AI Architect,Accenture,Databricks
 5970539215,Azure AI Cloud Engineer,CGI,Azure
 5970539215,Azure AI Cloud Engineer,CGI,GCP
-5970538745,Test Manager-Device SW,ZEISS,R
 5970532266,Large Language Model Architect,Accenture,LLM
-5970527987,Associate Lead - Software Engineer,Bajaj Finance,GenAI
-5970527987,Associate Lead - Software Engineer,Bajaj Finance,Azure
-5970527987,Associate Lead - Software Engineer,Bajaj Finance,OpenAI
-5970526466,AI/ML Engineer(GenAI),Maersk,Machine Learning
-5970525488,"Lead, AI Security Analyst",OSTTRA,GenAI
-5970525488,"Lead, AI Security Analyst",OSTTRA,AWS
-5970525488,"Lead, AI Security Analyst",OSTTRA,Azure
-5970524881,AI Engineer,Capco,GenAI
 5970523833,AI Architect,Accenture,LLM
 5970523833,AI Architect,Accenture,Databricks
 5970519879,AI Architect,Accenture,LLM
 5970519879,AI Architect,Accenture,Azure
-5969970108,"Lead, AI Security Analyst",S&P Global,GenAI
-5969970108,"Lead, AI Security Analyst",S&P Global,AWS
-5969970108,"Lead, AI Security Analyst",S&P Global,Azure
-5969970119,"Lead, AI Security Analyst",S&P Global,GenAI
-5969970119,"Lead, AI Security Analyst",S&P Global,AWS
-5969970119,"Lead, AI Security Analyst",S&P Global,Azure
-5969970103,"Lead, AI Security Analyst",S&P Global,GenAI
-5969970103,"Lead, AI Security Analyst",S&P Global,AWS
-5969970103,"Lead, AI Security Analyst",S&P Global,Azure
-5969968608,Advanced Software Engr,Honeywell Technologies,Python
-5969968608,Advanced Software Engr,Honeywell Technologies,Machine Learning
-5969968608,Advanced Software Engr,Honeywell Technologies,GenAI
-5969968602,Advanced Software Engr,Honeywell Technologies,Python
-5969968602,Advanced Software Engr,Honeywell Technologies,Machine Learning
-5969968602,Advanced Software Engr,Honeywell Technologies,GenAI
-5969253527,"Data Science AI Engineer, Professional 2",Gainwell Technologies LLC,GenAI
-5969253527,"Data Science AI Engineer, Professional 2",Gainwell Technologies LLC,Azure
+5969793288,AI / LLM Engineer,Infosys Limited,LLM
 5969246079,Knowledge Engineer,Accenture,Azure
-5969245819,Advanced Software Engr,Honeywell,Python
-5969245819,Advanced Software Engr,Honeywell,Machine Learning
-5969245819,Advanced Software Engr,Honeywell,GenAI
 5969239723,RIS Solution Architect AWS Solution Architect - AI Product Engineering Sr Manager,Accenture,AWS
-5968538219,GenAI / Agentic AI Engineer,Infosys Limited,Python
-5968538219,GenAI / Agentic AI Engineer,Infosys Limited,GenAI
-5968538219,GenAI / Agentic AI Engineer,Infosys Limited,AWS
-5968538219,GenAI / Agentic AI Engineer,Infosys Limited,LangChain
 5967977456,Skywise Engineer,Airbus,Machine Learning
-5967020980,"Forward Deployed Engineer, GenAI, YouTube",Google,Python
-5967020980,"Forward Deployed Engineer, GenAI, YouTube",Google,SQL
-5967020980,"Forward Deployed Engineer, GenAI, YouTube",Google,JavaScript
-5966995262,AI Architect (Classic ML  Agentic AI) - R01573598,Brillio,NLP
-5966995262,AI Architect (Classic ML  Agentic AI) - R01573598,Brillio,GenAI
-5966995262,AI Architect (Classic ML  Agentic AI) - R01573598,Brillio,Azure
+5966995262,Data Science Lead - R01573598,Brillio,NLP
+5966995262,Data Science Lead - R01573598,Brillio,GenAI
+5966995262,Data Science Lead - R01573598,Brillio,Azure
 5966845450,"Data Scientist / AI Engineer (Python, ML & RAG)",NeoGenCode Technologies Pvt Ltd,Python
 5966845450,"Data Scientist / AI Engineer (Python, ML & RAG)",NeoGenCode Technologies Pvt Ltd,Machine Learning
 5966845450,"Data Scientist / AI Engineer (Python, ML & RAG)",NeoGenCode Technologies Pvt Ltd,Deep Learning
 5966845450,"Data Scientist / AI Engineer (Python, ML & RAG)",NeoGenCode Technologies Pvt Ltd,NLP
-5966624427,"Forward Deployed Engineer, GenAI, YouTube",Google,GenAI
-5966624456,"Senior Forward Deployed Engineer, GenAI, YouTube",Google,GenAI
-5966623788,Software Engineering Lead - GenAI Platforms,Citigroup,GenAI
 5966107866,Teamhead – AI & Machine Learning,PUMA,LLM
 5966107866,Teamhead – AI & Machine Learning,PUMA,MLOps
-5965396186,Competitive Intelligence POD Leader,Teradata,Databricks
 5964787444,ML Ops and LLM Ops -AWS Engineer AIML,BMW TechWorks,Machine Learning
 5964787444,ML Ops and LLM Ops -AWS Engineer AIML,BMW TechWorks,LLM
 5964787444,ML Ops and LLM Ops -AWS Engineer AIML,BMW TechWorks,GenAI
@@ -913,10 +936,6 @@ job_id,title,company,skill
 5964787444,ML Ops and LLM Ops -AWS Engineer AIML,BMW TechWorks,MLOps
 5964777748,Large Language Model Architect,Accenture,LLM
 5964757606,Knowledge Engineer,Accenture,Databricks
-5964003065,"Live Online Instructor – Data Science, GenAI & Data Analytics",eDataBae,Python
-5964003065,"Live Online Instructor – Data Science, GenAI & Data Analytics",eDataBae,Machine Learning
-5964003065,"Live Online Instructor – Data Science, GenAI & Data Analytics",eDataBae,Deep Learning
-5964003065,"Live Online Instructor – Data Science, GenAI & Data Analytics",eDataBae,Statistics
 5963467315,Senior Data & AI Engineer,Comprinno,AWS
 5963464755,AI Architect,Accenture,LLM
 5963464755,AI Architect,Accenture,Azure
@@ -938,9 +957,6 @@ job_id,title,company,skill
 5957953733,MLOps Engineer - AI Systems,Mercor,LLM
 5957953733,MLOps Engineer - AI Systems,Mercor,MLOps
 5957239730,Large Language Model Architect,Accenture,LLM
-5956304619,MLOps Engineer,Infosys Limited,Machine Learning
-5956304619,MLOps Engineer,Infosys Limited,AWS
-5956304619,MLOps Engineer,Infosys Limited,MLOps
 5955889242,Principal Data Scientist,HP,Machine Learning
 5955809725,AI Architect,Accenture,LLM
 5955414392,India Scientist III & Senior Data Scientist - Gurgaon,WM,Statistics
@@ -963,20 +979,16 @@ job_id,title,company,skill
 5953667489,SAP SF Joule,Cognizant Technology Solutions India Pvt Ltd,Python
 5953667489,SAP SF Joule,Cognizant Technology Solutions India Pvt Ltd,Machine Learning
 5953667208,MLOPS Engineer,Cognizant Technology Solutions India Pvt Ltd,MLOps
-5953667346,MLOps Engineer,Infosys Limited,Machine Learning
-5953667346,MLOps Engineer,Infosys Limited,MLOps
 5953188125,"AI / Generative AI Engineer – Python, LLMs, RAG, AI Agents, Azure OpenAI & AWS Bedrock",Synechron,MLOps
 5952939510,MLOps Engineer,WITS Innovation Lab,Machine Learning
 5952939510,MLOps Engineer,WITS Innovation Lab,AWS
 5952939510,MLOps Engineer,WITS Innovation Lab,GCP
 5952939510,MLOps Engineer,WITS Innovation Lab,MLOps
-5952513300,ai and ml engineer,gohire,Machine Learning
 5951896939,Senior Data Scientist,London Stock Exchange Group,Deep Learning
 5951896939,Senior Data Scientist,London Stock Exchange Group,NLP
 5949500311,AI / ML Engineer,Accenture,Machine Learning
 5949500311,AI / ML Engineer,Accenture,Deep Learning
 5949500311,AI / ML Engineer,Accenture,GenAI
-5948194867,Lead Data Scientist,Philips,Machine Learning
 5948175159,"Senior Engineer-Devops, Machine Learning Operations",BOLD,AWS
 5948175159,"Senior Engineer-Devops, Machine Learning Operations",BOLD,MLOps
 5947942656,MLOps Engineer,TalentOne HR Consulting LLP,Python
@@ -987,8 +999,6 @@ job_id,title,company,skill
 5947942627,Mlops Engineer - Product Based - Perm role,TalentOne HR Consulting LLP,TensorFlow
 5947942627,Mlops Engineer - Product Based - Perm role,TalentOne HR Consulting LLP,PyTorch
 5947942627,Mlops Engineer - Product Based - Perm role,TalentOne HR Consulting LLP,MLOps
-5947931606,Data Engineer,Bean HR Consulting,Python
-5947931606,Data Engineer,Bean HR Consulting,MLOps
 5947121403,Machine Learning Engineer,Amgen,Machine Learning
 5946784801,Advanced Machine Learning Engineer,Ampera Technologies,Python
 5946784801,Advanced Machine Learning Engineer,Ampera Technologies,Machine Learning
@@ -1006,32 +1016,12 @@ job_id,title,company,skill
 5944445830,Gen AI Developer,NAM Info Pvt Ltd,Python
 5944424061,MLOps Engineer,Roninfotech Services,Machine Learning
 5944424061,MLOps Engineer,Roninfotech Services,MLOps
-5944173414,Sr Advanced Software Engr,Honeywell Technologies,Machine Learning
-5944173414,Sr Advanced Software Engr,Honeywell Technologies,LLM
-5944173414,Sr Advanced Software Engr,Honeywell Technologies,Azure
-5944173414,Sr Advanced Software Engr,Honeywell Technologies,GCP
-5944173414,Sr Advanced Software Engr,Honeywell Technologies,Databricks
-5944173388,Sr Advanced Software Engr,Honeywell Technologies,Machine Learning
-5944173388,Sr Advanced Software Engr,Honeywell Technologies,LLM
-5944173388,Sr Advanced Software Engr,Honeywell Technologies,Azure
-5944173388,Sr Advanced Software Engr,Honeywell Technologies,GCP
-5944173388,Sr Advanced Software Engr,Honeywell Technologies,Databricks
-5943573811,Sr Advanced Software Engr,Honeywell,Machine Learning
-5943573811,Sr Advanced Software Engr,Honeywell,LLM
-5943573811,Sr Advanced Software Engr,Honeywell,Azure
-5943573811,Sr Advanced Software Engr,Honeywell,GCP
-5943573811,Sr Advanced Software Engr,Honeywell,Databricks
 5942144918,ML Operations Engineer,Cephas Consultancy Services Private Limited,Machine Learning
 5941207292,ML Infrastructure Expert - Fully Remote,Mercor,LLM
 5941207292,ML Infrastructure Expert - Fully Remote,Mercor,MLOps
 5940632312,Gen AI Engineer,Techify Solutions,NLP
 5940184276,MLOps Engineer - AI Systems,Mercor,LLM
 5940184276,MLOps Engineer - AI Systems,Mercor,MLOps
-5938642061,MLOps Technology Lead,Infosys Limited,Machine Learning
-5938642061,MLOps Technology Lead,Infosys Limited,MLOps
-5938634173,Enterprise Sales- IT Staffing,Durapid Technologies Pvt Ltd,LLM
-5938634173,Enterprise Sales- IT Staffing,Durapid Technologies Pvt Ltd,Databricks
-5938634173,Enterprise Sales- IT Staffing,Durapid Technologies Pvt Ltd,MLOps
 5937512954,"Senior Engineer, Agentic AI & MLOps Engineering (5-8 years)",SanDisk,MLOps
 5936843482,Large Language Model Architect,Accenture,LLM
 5936841696,Knowledge Engineer,Accenture,Azure
@@ -1063,7 +1053,16 @@ job_id,title,company,skill
 5927319629,Vertex AI-GCP,spectrum talent management,GCP
 5927319629,Vertex AI-GCP,spectrum talent management,Vertex AI
 5927319629,Vertex AI-GCP,spectrum talent management,MLOps
-5926966148,SR AI ENGINEER CONSULTANT II-INDIA,Lumen,R
+5926961958,Software Engineer 2 - MLOps,Costco,Python
+5926961958,Software Engineer 2 - MLOps,Costco,Machine Learning
+5926961958,Software Engineer 2 - MLOps,Costco,GCP
+5926961958,Software Engineer 2 - MLOps,Costco,TensorFlow
+5926961958,Software Engineer 2 - MLOps,Costco,PyTorch
+5926961958,Software Engineer 2 - MLOps,Costco,Kubernetes
+5926961958,Software Engineer 2 - MLOps,Costco,Docker
+5926961958,Software Engineer 2 - MLOps,Costco,BigQuery
+5926961958,Software Engineer 2 - MLOps,Costco,Vertex AI
+5926961958,Software Engineer 2 - MLOps,Costco,MLOps
 5925631507,AI/ML,Nexus Jobs,Python
 5925631507,AI/ML,Nexus Jobs,Machine Learning
 5925631507,AI/ML,Nexus Jobs,Deep Learning
@@ -1081,7 +1080,15 @@ job_id,title,company,skill
 5922924720,AI Product Owner - AD & SM Level,People First Consultants,LLM
 5922393623,BD/ Inside Sales role.,Acura Solution,Machine Learning
 5922393623,BD/ Inside Sales role.,Acura Solution,MLOps
+5922024793,Mlops Engineer,Marble X,Machine Learning
+5922024793,Mlops Engineer,Marble X,Kubernetes
+5922024793,Mlops Engineer,Marble X,Docker
+5922024793,Mlops Engineer,Marble X,MLOps
+5922024372,Cloud Engineer,Thinqor,Azure
+5922024372,Cloud Engineer,Thinqor,Databricks
+5922024372,Cloud Engineer,Thinqor,MLOps
 5920457006,Prompt Engineer,KimCC Services Pvt Ltd,LLM
+5918823199,Data & AI Consultant,HomoBotics Consulting Inc,Azure
 5918823005,SD-1,Wokelo AI,LLM
 5917328882,Knowledge Engineer,Accenture,Databricks
 5916911867,NLP Engineer,GeniaTEQ,Machine Learning
@@ -1090,6 +1097,12 @@ job_id,title,company,skill
 5916864169,AI/ML Engineer(immediate joiner/serving NP/served NP),Thotnr Consulting Pvt Ltd,Machine Learning
 5914010996,Knowledge Engineer,Accenture,Databricks
 5913996297,Knowledge Engineer,Accenture,AWS
+5910237678,AppModernization_AWS_Solution_Architect,Accenture,AWS
+5910234178,AppModernization_Agentic_AI_Solution_Architect,Accenture,GCP
+5910226362,AppModernization_AWS_Solution_Architect,Accenture,GCP
+5910198562,AI Infrastructure Architect,Accenture,Machine Learning
+5910198562,AI Infrastructure Architect,Accenture,AWS
+5910198562,AI Infrastructure Architect,Accenture,R
 5907670396,AI Solution Architect,Unison Group,GenAI
 5907670396,AI Solution Architect,Unison Group,Azure
 5907670396,AI Solution Architect,Unison Group,Databricks
@@ -1102,6 +1115,12 @@ job_id,title,company,skill
 5905894532,Data Architect,Accenture,AWS
 5905893438,Large Language Model Architect,Accenture,LLM
 5905893438,Large Language Model Architect,Accenture,Databricks
+5904035738,Cloud Engineer – AWS & AI/ML Infrastructure,Aptiv,AWS
+5901696681,Data Platform Architect,Accenture,Machine Learning
+5900708486,Senior Software Engineer _MLOps,BMW TechWorks,Python
+5900708486,Senior Software Engineer _MLOps,BMW TechWorks,Machine Learning
+5900708486,Senior Software Engineer _MLOps,BMW TechWorks,AWS
+5898164793,Senior AI Platform / MLOps Engineer,Ampera Technologies,MLOps
 5895349917,AI Infrastructure Architect,Accenture,AWS
 5895347271,AI / ML Engineer,Accenture,Machine Learning
 5895347271,AI / ML Engineer,Accenture,Deep Learning
